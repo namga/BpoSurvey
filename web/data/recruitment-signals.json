@@ -1,19 +1,10 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-11-28T08:46:47Z",
+  "updatedAt": "2026-11-29T08:31:16Z",
   "provider": "Google News RSS",
   "itemCount": 30,
   "items": [
-    {
-      "title": "Doanh nghiệp Hà Tĩnh mở rộng kênh tuyển dụng, tăng sức hút với lao động - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTZKakxoT2IwZDl6TG84SDUxNmE2b0NVd2RBTGN4Qkh0WTFVZ25ndlp3R1FUQmY3ZnNnYkY2M3lMclB5RUYxWUxnYWRNNVVXLUo4NDJHUWItWGE4eU9RYUlWMVRPWlFRQlgzWjBlV0dCR3BQZjlhYlJiaVFtQ19XTHE2OWc1eDlnSkg0dHJpNjliXzA4cUJLRmk0b0lCYkx4TFJrSGlLOA?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-11-23T08:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
     {
       "title": "Doanh nghiệp Thành phố Hồ Chí Minh \"đỏ mắt\" tìm ... công nhân - Vietnam+ (VietnamPlus)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXF4S09SY1NLRmJFQmFiY3JmYklYVmlSLUhYYmZFdS1rU3FRaFFOZ2x0RG1sNGhGcWRNN051ek5hTkZ2TW9Oenh3aUpPa0w4NmZlSDV4VWdrSUpmTWRUdnpNd0FhZjdCTml0Z2ZHUjQ5NU5BbFAzTmp4T2RBZXB2NF8xd3ZTN3ZRekVGZjBIMzJwcFZIdUtzc2VoUlotRUU?oc=5",
@@ -64,6 +55,15 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGdVdUp0VEVwNWptSVNQU3FuNXRITE5ZWXBvdHoyWkVDZ21vRFpFQTZKRzVBTUJOYU1Pa0hqdUxwVW90cUdqM2FSaFBJSTBMR1BVUFkzcU82UmE5eFE4N3JNX0hueVRoT2oya3ZPWUxIek01OWpDQ24wUzgxbnJfWll0QThpcGpvX0NWc25YV05hRDYxdlI4NzN0NnVzRmN3cEE?oc=5",
       "source": "Laodong.vn",
       "published": "2026-03-02T08:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Doanh nghiệp ở Đồng Nai tuyển dụng 2.000 thợ may - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVBWakpwR0E2MlVGQkl4UlA5WWtaT0lIZHB5WkcwYUhLWTBBZFlsQ1RSY29Sd18ybzgzSUJfblVJTnZhTi1MV2U2SW41VFg5ZlQtVHRQN0VoRXZhd0NudnZPM1V6d0xmaWNTb1YxeE9ObFpob2FZYkEtSFk2U1ppbkRRcTY0Rms2TndEcVdXcEd5QQ?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-03-01T08:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -132,15 +132,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nghiệp ở Khu công nghiệp Phú Mỹ 3 tuyển dụng 300 nữ công nhân - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWkhOeTNEdjZyM2xPV0xoaWlEOG5vR2FfLVc2SmpIblFUSHF4TE9PMTQ3QzMzNkotY0RucXhxTTJIMW9RQ3E0YXFyRUZpRm1KdmZCLVlYbl9STHphRXhUUFBoSF9yMFBkVFB0ZnptSnNiR2t2YS1JMlQ5Q2U2dXJVdUlMOVFzcklNWHY3XzFmOU40b2x5dFRzamJERlFFdFFWZGNLcmc3X1Z4alhP?oc=5",
-      "source": "Laodong.vn",
-      "published": "2025-08-20T07:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Tech Talk #6: Viết lại kịch bản CRM khi AI vào cuộc - Brands Vietnam",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGMyU0p4VkJObUtqQkFZdzhvUGhBb3l1X25zODF3VVdwaHNlZFowdFN3aEFGZVFVejFLUDgtOU04aVN5d3o4QlR1SHFJcjdyNUlMdFdzenIxNVIzT2RpY08tTnpfekNxMVBZeEdsLS00aWZiemdvZUdhbzNMUG1mMkVYMG9ZZURWbXRKSExubUQzZFBNU3ZfU0p3?oc=5",
       "source": "Brands Vietnam",
@@ -181,6 +172,15 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLU01THZpTmM1UmwtM3FkRGMtWjdaTVFfbnBNT2xoVV95cVlUQ3BTWkc3THB5SVNLcVpKbkwyaHR5NG5fNzBDWmxIQzAyT1JqTl85VFhqWWV1VTAxSS00MFRvREJwcWdwcUNWOHo2RVhMbGlDM1dPVTI0NHFRNUMxRWpKYnpIZWQyd2htSUd5M1RzSTZXUHNNRTBIXzRvMFh3?oc=5",
       "source": "Laodong.vn",
       "published": "2025-02-20T08:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Một công ty ở Bình Dương cần tuyển dụng 4.000 lao động - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlQ0Z25CVVFaMlRPUHJ6elpGUnBCVnhvVGR3dF9QTjd6Ym5Bb2JNRTJrWThuTktXeWtta3g2MC1mTklXZk5qN044c184WTQzWVBwSDBENmJsOHNxeFYtd3M1SEVVQmNnNVpTUHFETUZuNWl1aG9sbjU3emZyYzdqc3EwSUNKVjE2ck91QzJEUmp5QkFqbWtvb093?oc=5",
+      "source": "Laodong.vn",
+      "published": "2025-02-19T08:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
