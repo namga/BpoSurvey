@@ -1,16 +1,52 @@
 {
   "schemaVersion": 2,
   "feed": "market",
-  "updatedAt": "2026-12-06T08:40:27Z",
+  "updatedAt": "2026-12-07T09:38:59Z",
   "provider": "Google News RSS",
   "itemCount": 53,
   "items": [
     {
-      "title": "Giá bạc hôm nay 6/12: Bật tăng, vượt 46 USD/ounce - Thuonghieucongluan.com.vn",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWV9SNlhOUmJ5SEJJR1MzOXotakpSNDViejVxMWNHSDhSSFJNNUkwWkpZQjJaenpVUDd3SXdfUk01WDdnR2lQZ0lYdkZGeG5ScXZfU3JIeDljRFhhaE1IODlZeVh0aFJiTnhjRUVEeWpXR0I5UGZreEJuRFZnRXpQeVdfdnpRd0FTZjFCZWFJMEp4Q2FZbnA4d0Vn?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "published": "2026-12-05T23:17:00Z",
+      "title": "Lương trong nước tăng, xuất khẩu lao động đứng trước bài toán giữ sức hút - Báo Thanh tra",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUW52cGdnTkh5TndfbnBzdkNYVTQ0d1N5U3RWN3o1b1JXREgzTWUyUkljVVBwWVhYc19RVnVYV29YcDFjZGZsOFZFd25vajdvTXM1UE1yY1V4Q3NDaVBYeTJzd05iYVlMTU9qNmkyZ3JCNjBETFNWUi1YVjhHbmF3M0R6LUpCM1NDa3lwMndpaGxicHdOSVZpTmtka0RCVkN2MFlzMXFTOVZqeEhhU3JoUHk1Q0l3MFhTSlNxdG1idHNQak5mZXJkSQ?oc=5",
+      "source": "Báo Thanh tra",
+      "published": "2026-12-07T09:05:18Z",
       "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Mở rộng thị trường lao động, nâng chất lượng việc làm ngoài nước - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFFnSDJwRUpacVJRVkZLT2dpMFpFR0V5QWNjb1c2Vk5HVGExNTIxLTNjZHBiMHpSUGo3ZDVhd19WOEZaemh6VHFaTWdzTGtUNmgyWm9BTFd0VVZtQlEzQ2Z2eVlrc3doRDNsVElwY2ZQZldLTDZxR3J1Zy1GVnEtd2ZqODNFUmxadk52Y0xqRQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-06T09:57:40Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Thị trường lao động cuối năm tăng nhiệt: Doanh nghiệp cần làm gì để tuyển đủ người và giữ chân lao động trước Tết? - Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUTFZN3o2SnBwNWJEcjhDTjI4VkdJT2lDTmpZc2Fwb3JYODZUM3E4YkpYaWFldkp0U1pvcl9ENUpNWTVKajgzNjNEVmdqci1URks3TTVON19jUFRucUlhZmlCMXVvdGt4OVh1aU9sQ1lwMkl2Vm1yaW5fazFpWGQwRWRzQW1iaDd6WDNQcVdQTTBoVmlNaEh2ODhtODJxNFRQc3I0bFIwWTA4Y2lLSHRSSUdZZTNkWF9rRVJMTExTY09EalBuV1N2ZHJFR2JfNmQzdmdnZFI5NnYzSC1sU25WeE5R?oc=5",
+      "source": "Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "published": "2026-12-05T04:21:12Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Thị trường lao động Hà Nội sôi động dịp cuối năm - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1SXZBZF9vSjREc0hjSzd0OXVKdmpaUWdrcDE3R1Y4dDdwNEJ6anRBVUlOdEFhODZhLXUxZ0Z5WXd0RUFHZkxxNTV6d2hZNXAwdXc0Z1NMejBNQXQ0VUFrWkhxWDNSeS1mY2ZoMGFuQmlMWVp3WGVhQjVlQQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-05T04:07:11Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Lao động ngoài 40 tuổi khó tìm việc, lo mất lương hưu - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVhhZlg0eXhtRF9XcTg0STNGVzdfQ3BUMkU0T0pjMXhUbTVza0lZLVl1OE5OTTRMQ01BbUdwZTdTVDhvbmtVbWd4aktITlpIQ3VUQVk0SjJQU2hYaUFNM09vSkVjUHpqTHlyUk1jaXNCRWgzeGpSako4dk1tLUc1cktVLUprNDJkdlFLSDZmUXE3bUhRWV9GYw?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-12-05T03:10:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -19,6 +55,15 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0UGxSZGhHb3BvM0VwMkVkVVMzX000b0dBcHNvM2VNWU1jMTYtRVpTMXlhczdrU1lrYmlaTHdRSE5ubEZsNTZZYks2eVFmdVdIejZnV01iXzRocExUeUhCXzRzMHQtbFVXa1ZVZV9TUE4zVjJ0bm9HWWRuLWxnNnc?oc=5",
       "source": "Vietnam.vn",
       "published": "2026-12-04T11:02:07Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Lâm Đồng: Doanh nghiệp tuyển nhân lực kỹ thuật nông nghiệp, bảo quản nông sản - Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1gtZG53T2JlMW41eDhMcVJJanVjNHNRM0w0elFyTm9MMk9GRlFFYVh2QmNVQ3g4SHNneXBnaDlxYTZRUnczWlJvaHVOWEl1My1RdnhhaklMQUFUMThkak4yLTl4WldTUGNHSUlnaXZXal9XSFpHWEFsbEdHd1J0UFVHRkFQcWVyU05URS1Iem9GOEpoSERNVGEwVE51Z0F4QnZfbmxGWXRidk01aUZkaUdsUQ?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published": "2026-12-03T08:35:54Z",
       "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -33,19 +78,19 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Đơn hàng tăng cao, doanh nghiệp khó tuyển lao động cuối năm - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1ZvY25fX2VoQmFqSVlQTThLclRQTUJoN2VwRTRNaWJWdFNJWjZKcm5ROVB6VTJVXzc2dHdqQXowVnI0X1lvNGtDV0M1MXlKLTVmZ1NNZWp4MnhrSThGVTV2QmNGWGdFakVSQWluZmU3dXVtTlFqWlRaNnc0TEppSzkxUzEzS2thVG9fSmxmdnAxaVQzZHFBSlp2S0NaZlNp?oc=5",
-      "source": "Laodong.vn",
-      "published": "2026-12-02T03:00:00Z",
-      "topic": "Tuyển dụng / lao động",
+      "title": "Mức lương cao nhất Việt Nam năm 2026 là hơn 1,5 tỷ đồng/tháng, tại một doanh nghiệp lĩnh vực tài chính -ngân hàng - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSUduQUFpdnR3WXRMVEx5dUx2c2FNdEdYcFE1a21hajFVaGpOZnZRNTliM2p3RHR0UGpwdlp1UHhYYi1LU21uLVlTbFBQNElWd3RwMi1MQk8xaEFCMzdDTDI5d3N2M0lSb2hPNVE1UG10cGZHU0d6QVZVaEdxaGVyTUllLURHS3V1VEVPZGJUbGhBbXpoekFZUTFYWUpTbGxEUGR1OUpFeEd6dGFabjhxa2RHQ2ZDYlV3M0pENk1obTg2eDdKa2RvcWNfWWRSSUpWc1dZMXBJUjVVVXdDeDNBZ3YtS2Y?oc=5",
+      "source": "CafeF",
+      "published": "2026-12-02T06:55:00Z",
+      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nghiệp tăng nhu cầu tuyển dụng lao động, mở rộng cơ hội việc làm - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlkzZ2ZReGtadnFEQXhVN3FUbkdYRzlBRkoydmE3Q0g1cDVhYVVYUF82RTROUF9hM1U3aEF2bjFCak9jRkxqTlozblEzTXBKWjR2dW4zU3RrMXhTUGJ5SDExWmNFMEtWaUJkcllweGo0ald1N1pBalliRkVhQkdyRWc0T05yYW1HZEhkcFUzWUtvQUw2Um9R?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-01T04:24:40Z",
+      "title": "Đơn hàng tăng cao, doanh nghiệp khó tuyển lao động cuối năm - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1ZvY25fX2VoQmFqSVlQTThLclRQTUJoN2VwRTRNaWJWdFNJWjZKcm5ROVB6VTJVXzc2dHdqQXowVnI0X1lvNGtDV0M1MXlKLTVmZ1NNZWp4MnhrSThGVTV2QmNGWGdFakVSQWluZmU3dXVtTlFqWlRaNnc0TEppSzkxUzEzS2thVG9fSmxmdnAxaVQzZHFBSlp2S0NaZlNp?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-12-02T03:00:00Z",
       "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -60,11 +105,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Kỹ năng số - “giấy thông hành” trên thị trường lao động châu Á - Báo Đại biểu Nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmsxblppNkZqUU01UGFjR1VsdWpZNVAtb0lrajVzeVFneVExWW03ZWxxZlh5WXNDZzI2Ny1xR2NNYnBZSVhLM3IxNlNtMlBNT0F2dmM1Ny02ZVJuUWZSRlZfYWFQbEhHYWxSQ3lQc0ZyZEFGSURRS0pOWDZ3ZnIyc2QzcnRQS3FYSWVVMXlWSU9VYU9GcTMtSmc3SlVSZ3M?oc=5",
-      "source": "Báo Đại biểu Nhân dân",
-      "published": "2026-11-30T14:05:01Z",
-      "topic": "Nhân sự / tiền lương",
+      "title": "Doanh nghiệp tăng lương vẫn khó tuyển lao động kỹ thuật - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTEFXTUtOUGdQbThDSjk4a3VJYU5JblBab2xiQmZ2REcxZDRkV0YzZ2tDTjBtaDBCOGhiRGhjQ1ZNRldYUW5aM2dnSThfQ20wY3pQbnB5ZWtkUUNmNThvWE5hb1JYeENuNmE5YzlNRzRHalNLVFNqSHJraDE0c2Ixa2RzUzlweFE0dTY4NDc3d2t1UzFZSnF5TUtyelc?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-11-28T08:00:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -74,15 +119,6 @@
       "source": "VTV.vn",
       "published": "2026-11-28T04:51:00Z",
       "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Doanh nghiệp tăng lương vẫn khó tuyển lao động kỹ thuật - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTEFXTUtOUGdQbThDSjk4a3VJYU5JblBab2xiQmZ2REcxZDRkV0YzZ2tDTjBtaDBCOGhiRGhjQ1ZNRldYUW5aM2dnSThfQ20wY3pQbnB5ZWtkUUNmNThvWE5hb1JYeENuNmE5YzlNRzRHalNLVFNqSHJraDE0c2Ixa2RzUzlweFE0dTY4NDc3d2t1UzFZSnF5TUtyelc?oc=5",
-      "source": "Laodong.vn",
-      "published": "2026-11-28T03:00:00Z",
-      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -123,38 +159,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Phát triển thị trường lao động, giải quyết việc làm cho thanh niên Việt Nam - Thương hiệu và Pháp luật",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHVWX1ZtMmdqZ00wb2JJbjk4aXotbGdWMURZVlc3N01vZXdjX205d2tlcl9TSGZ2TzluOVdhQ19NRk5SNElVUUdmN1pSZ1RVM05pVVZybGtfYzV4dXJuVjFkdFFWc3dCSU1ILTM4VjZLM3dmdE80MERaRDZpcXJlbUxmYUtvZHg2OXNQY3I0azZFZUJJNkdUOWhIUkwySzk0SHhwbEEzakhrUzY0Y0hGVnNBM3VfVV90MkE?oc=5",
-      "source": "Thương hiệu và Pháp luật",
-      "published": "2026-11-14T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Gỡ khó bài toán thiếu hụt lao động cho sản xuất - Báo Thanh Hóa",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ0ZCdHVpZUV0RzBJRUpEZVV6TDlJSF9XVE56Y0lQRnNtN2pqc0g1VW42VUFtX1JrNlhvTHBhWHJlN2xVUm44YmRwUkpGSlliRmQwNEVvLUpFVkRla3cwakRoYzBBbl9GZElRQUVHSE9CYk5PenRTb2V4WDJOZVc0YndfTUFkRmZH?oc=5",
       "source": "Báo Thanh Hóa",
       "published": "2026-11-13T08:00:00Z",
       "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Không phải tiền lương, đây chính là lợi thế cạnh tranh mới trong cuộc đua nhân tài của doanh nghiệp - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHdXSndRLWRJemlhUGNnQ2tUd24zdzdLYzlka3poZU9KTjBmX3MzSVlwbndwTFNYcFFjVzhDckx6U2RWejFyeDVHMm5PbWdqVTRLcDR0Vkgtb2tuZ1RGcmJVVGc0VkVaZ0hURE1zcW1ZT1pzcUdMdUhCUk00ZFVLZXVtakFfa25kMjhnd01BNnhlbUcxVDVwXzBpbjc4VmtVeEg0a2VtMEwzR2tFeXFHTmQ3V09QY204U0tQYVVsZGhyRnl2Y0lRYXZfSmxWeW5aMkt5ZA?oc=5",
-      "source": "CafeF",
-      "published": "2026-11-13T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Chưa đầy 2 tháng nữa, toàn bộ người lao động Việt Nam đón tin vui - Người Quan Sát",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2FJVWlabk9iWG5aSTExd1hsTU1Tb0VuRG1YSl9vdmNWM2VnNXVoUWRpQzBrOEt0WUcxcDZRYTY4Y1dEQko5dXhobWxURmxIR3BmVjF5bkItNEFJOGpkRWt5aDl1T2VpX29aYjljOFQ2S093ek1icC1WTFIwdWVuaVo2cXhLal9JZkVYSkZXQnBWMFhPUndWejlNNi1ZU3c5dEE?oc=5",
-      "source": "Người Quan Sát",
-      "published": "2026-11-11T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -186,15 +195,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thị trường lao động cuối năm: Đầu việc tăng vẫn khó tuyển người - Báo Thanh tra",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzdXM0s4cU53Z2ZYZEJQdEVFTXRZYjBtZ1hqZVhVb01kVTNVMG50UElpTDY4OUVLT2hVQzVfbHRNVzBYeG9zNGJ6YVo0WUhsT2t2U1RLVmVCbEQtMUY2X01qUFBYX0docEdybDNtd18yX1FyS00xcGpaTllGUlVnVGYyYkVmMEJfaTFQUEVla2F2NGZMMGtUZ1ZZNTZtTEFDQjN2NWN3czJ3YUJBdjdJV1FMU1dwTGNRaXhz?oc=5",
-      "source": "Báo Thanh tra",
-      "published": "2026-10-22T07:00:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Thiếu lao động, nhiều doanh nghiệp ở Hải Phòng huy động công nhân tăng ca - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkM2UUx4aHFOeklUa2Z1N2oweFE5dDBKLTFHbU1vMEdqcW9oTk9OOGtaTjlKcUF0b3BxcTc4M0JjdUg1SHZVU2xlZGYyVV9Qdk53RER4VGpheUhpa0xjeEJ0WkNSd0tMV0JEMDdQYVItUjZpYzlUNHlzWjVTS2ZBa2tQMlg2V3NXbDVEYnRSZ3pNSFYtWXJ4Y2NrMzZYWmZaZ0haRXo4SmVDTm53MGU1bVhVRQ?oc=5",
       "source": "Laodong.vn",
@@ -209,15 +209,6 @@
       "source": "Báo và phát thanh, truyền hình Quảng Trị",
       "published": "2026-10-16T07:00:00Z",
       "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Cải cách tiền lương - Đòn bẩy đổi mới nền công vụ: Bài cuối: Hài hòa thu nhập và năng suất lao động - Báo Đại biểu Nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWRGbDJkYnVkaXNnc09LamJEUFktM05RQ1hNU1paaVZYMmFEWlhPUUpFRVBxbGNWRU1XVllqdFllTkVkM1RqVTJ4aVdMTmJCZUpYX1YxX2tDT0gxRS1ZdGZJSDJTNWlFcEJRTzhhb0x5bzBmM2pfaEhNMnVfR1ZrVUUyZHpBV3daeE9IdjhXQVBjUnVrWkplcGIyYWFpNDBpeGNyU3NOMmhzdFZlVXdKdW81aTQtZ2FxTjRCX0FJMGhuaTNrY25yak1SZVlJY0pm?oc=5",
-      "source": "Báo Đại biểu Nhân dân",
-      "published": "2026-10-11T07:00:00Z",
-      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -321,11 +312,20 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Tăng tuyển dụng lao động, nhiều cơ hội việc làm phục vụ sản xuất cuối năm - Báo Thanh tra",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVR4eHlzZG1VZzM1aU5DTVNnZFBwQVpIcnBHVzRfZTB3TmhxUml1bllyU1BMc09hQWl2d1N1Ty1oRElaV3dsNVRheHAyWDFDWGZzRE9xOHUwRWwwYTVjNmJGUXRBaGd2LUZMdWZvWkwxWHpNZjNFRTBSR2N4cENYVHB5b1ZhZk1ad3lTMGIwRkxUeWticGk4cThIRGZBdEV2X1VGUkQ1SmJLa1JKZmlzLU1uMmdWSHFUT3VZNlVTcjZXVVNfT3NMbQ?oc=5",
-      "source": "Báo Thanh tra",
-      "published": "2026-07-30T07:00:00Z",
-      "topic": "Tuyển dụng / lao động",
+      "title": "Lao động 35-45 tuổi đối mặt với nguy cơ thiếu việc làm - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEY1Q1RyN0gxWUN2ZjlNOV9BUDRtd2ZPN0xfQ1NBZms3bnFLVlJQVG5JVWdWck9XWHk1S3RyOGQxaXJid1p3M0ZrYzNFQ1RsSHhrdlVvWktvVFZ0djRBUUU4cU5YMjdpOWZ4UC1OU1lYS1RaV25qWGJ2N3U2N0p2bm5iTUJUQXZqemZiUy1KdGt3MFk5VmZv?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-08-04T07:00:00Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Tiền lương và an sinh trong kỷ nguyên số: Không để người lao động bị bỏ lại phía sau - Tạp chí Kinh tế - Tài chính Online",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYnpxNjdRNEZYbnA0WW45bC1qNzBtQ0psLVFhX0l4ck11WE9vLXhtSi1DZDhhNjZ1a3ZERExhaXBLcVlFXzFfejlmSEozNUlCVGRoRUp1ckZReWQwX3cxTVE3MUZkMmdzbHdtYlFNcG5uVlZuQ2F4ZG1kYlpZdUdJQzZ6NFVCNGt0VTJyUEFVWkhUSFJKdGNqU0Q5M2VYYjRTVHoxQUZtUkZoZmZPS2VMa29CV2t6YmMtZlVfTVU1VDZ6VnhkU1g3ZEVUXzMySVU?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "published": "2026-06-22T07:00:00Z",
+      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
