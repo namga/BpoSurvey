@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-09T12:31:44Z",
+  "updatedAt": "2026-12-10T15:12:18Z",
   "provider": "Google News RSS",
-  "itemCount": 29,
+  "itemCount": 30,
   "items": [
     {
       "title": "Sôi động thị trường việc làm | Việt Nam hôm nay - VTVgo",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5JYVRBd3VxUlNYaXp3RmI4dHpSOHFPWklhdjU3Smg4SUg3US0yWjJkbFE1U1E2dEhYc0VkbUU3SkI?oc=5",
       "source": "VTVgo",
-      "published": "2026-12-05T00:00:00Z",
+      "published": "2026-12-10T00:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -105,9 +105,9 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Cuộc đua tìm kiếm nguồn nhân lực của các doanh nghiệp tại Bắc Ninh - Thuonghieucongluan.com.vn",
+      "title": "Cuộc đua tìm kiếm nguồn nhân lực của các doanh nghiệp tại Bắc Ninh - thuonghieucongluan.com.vn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWE4QWVYS25QRFNDQS1HVVpvLVJqUnFVMTBDRVd0SHRMdDV6eThRbnVXeDVrcFp6RU5mS2V4MTFpMUN2NUxHUVpuRnVyQXE0bE45ZzZHU2lYemRNQ0tuSWlhczNvcFNZWlFZN3U1YlV0OWhncXdZUzFtRjVOSDExNEh5bW1SbGlEQ0RhdVUwYVlzakg4RnJTRUx5cFlnWk40N0lLQ0JFbzVHajdadjE3T1ZJWQ?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
+      "source": "thuonghieucongluan.com.vn",
       "published": "2026-09-13T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
@@ -168,10 +168,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Gần 14.000 việc làm đang chờ người lao động ứng tuyển - Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk9UUUZXRFpGWXlUMmZpdXdPTWpnNHktU2x5WUNqbUJYSU1rbEpHdDFfWjF0czRod0VvSDhad0xaQl9GNXNjcnNwa0xPdGxFT2FxekFSZzRYbGFRM0FCV2QtS2VCUVRaMW84R0M0dEk2eWVKV0tuUnl0b094czFpc3JUZkE0bFFTay1Sb3BKV3RXY3hjTWpCcXI0MnN2ZU44UHE0MXU2enFhZVJOYXNtMkRsbjk?oc=5",
-      "source": "Báo Dân trí",
-      "published": "2026-07-11T07:00:00Z",
+      "title": "Số hóa thị trường lao động: Kết nối nhanh và hiệu quả - Xã Sơn Động",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGNfSUVYZ3I2elV6SjkxYVNQY2Fwdl9SQjZHSHZKVlR1NnZVZ1ZMb3kxeUpmd3M1QkxTdmpuQllYU01NY2dxWlBKbUF5c2w1NVVnbnl3c1RaWVBLaVg0anNwX2UwS29rZlM3QVZnVnotY2lTOUc5bE1aRXIwOGVLZFRZdnRtbTlJRWl5M1ZKSnQ5ZVNaVkF5N3E0UG1FYVFLam9jYXFscWx3VFM1X0VVbV8zQQ?oc=5",
+      "source": "Xã Sơn Động",
+      "published": "2026-07-23T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -195,8 +195,8 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "VietJet tuyển dụng: Mức lương hấp dẫn, môi trường làm việc chuẩn quốc tế - Việc Làm 24h",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qQjZLdXZkRUxaWmNrbVNlSWFTRzRNeGxnZU9kQ3RYd2lDa295bkFiVWJXWlYxdGRrZ0dBQndvODhWUFAwQkYyWF9KaHlCQk1ueXJUNmxGQTRFVGdZUDh0dWllbGF1M1hmeF9WbnpubHpwa2FMNWR1VQ?oc=5",
+      "title": "Top 10+ công ty bảo hiểm lớn, uy tín hàng đầu Việt Nam - Việc Làm 24h",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSU3pvdkxHWl9FRVEtZjVUMVRpTjItTjFweEJoanVmZ3lJZXRxaF9BRG1md21rZl9ZNmFDNGNMcHdra09aMVVuNmRsbUJPNTB5elBmc0FsRTUxOTVGVm1sQXdtcjdpZ3hPTGtDclRVWnQtWi1RR0xVRjRQYw?oc=5",
       "source": "Việc Làm 24h",
       "published": "2026-05-01T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
@@ -235,6 +235,15 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUZxR2I3VzBFNlN0dXlNNUp3OW1rMU9pbF9OV3ZiVTltbVpCV1RkU3QwVUlHRUhHc2xkSDUxMEx2WWptcUVQQW91SDF2SFk1VFBqWmxRR3FBUDFaaUJVTlU3Z2hSWl84Z1ltSm9HcGt3ZE1DUDYtQm02Ynl3ZEMteW5ISVFHTXpaem5tTWZ1ZFFkN3dNazBlVkJtRlpJSEpPYnRDRncwWUtFeWtrb21OUDZOcGlWTzFBLVhfODF3?oc=5",
       "source": "Brands Vietnam",
       "published": "2024-05-01T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "VietJet tuyển dụng: Mức lương hấp dẫn, môi trường làm việc chuẩn quốc tế - Việc Làm 24h",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qQjZLdXZkRUxaWmNrbVNlSWFTRzRNeGxnZU9kQ3RYd2lDa295bkFiVWJXWlYxdGRrZ0dBQndvODhWUFAwQkYyWF9KaHlCQk1ueXJUNmxGQTRFVGdZUDh0dWllbGF1M1hmeF9WbnpubHpwa2FMNWR1VQ?oc=5",
+      "source": "Việc Làm 24h",
+      "published": "2023-05-01T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
