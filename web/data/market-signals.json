@@ -1,16 +1,79 @@
 {
   "schemaVersion": 2,
   "feed": "market",
-  "updatedAt": "2026-12-15T20:08:14Z",
+  "updatedAt": "2026-12-16T12:11:18Z",
   "provider": "Google News RSS",
-  "itemCount": 49,
+  "itemCount": 50,
   "items": [
     {
-      "title": "Doanh nghiệp tăng tuyển dụng, thu nhập tới 25 triệu đồng/tháng - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNU5FOGR4V1hEV1VIRGJBSGVwUW9zRTd3OVZzdEx2VUJWTWp1c1plYUdHTzlCLVBDeWNSQy1oZUNYUGRsNnY0MnFiUEowZFh3Mmh6OWxJVTY5a1FRR0xFbk1zLXlGdzBLNnAxT09mRURwYlo3OXV5eUFOTHZFaFhNV1hPbVFuNnNKS0tORw?oc=5",
+      "title": "Phát triển nguồn nhân lực và thị trường lao động bền vững, bao trùm thích ứng với sự thay đổi của công nghệ - Báo Nhân Dân điện tử",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3VLVF9HWlN6dDZVTlVPZ011bmljTU1taTE5N0hXMjJRdUNKci1Xcjd5c1hGdERxY2hybElhY2lva2JLLWxzT19ZOTQ2WFQwc3g3RnBYbXJ2ZXZuMk1INC0yek5XQlBsaVF4STNyZnA5S0VuUklTUTE0ckpGd3RxMmtyWUs0TU9ScEJRYW5BWUlBNTJXb3oyY2s5TkdfaHl0cUsxRDBNU3FUNEtYdmJZT3hDLTlUekNvTERyamFBeW9sczIxV1paTkpkdlQ5MnViZXJUNVJEbDd3dw?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "published": "2026-12-16T10:54:39Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Bộ Nội vụ thông tin mới về cải cách tiền lương và thu nhập người lao động - vtcnews.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmxzdFpHZDdfY2FWRm9ZUm1LaWJwTU9QOG9GOURITEY1bExuTXZWYWE2ZWI3WWxtRXB0bEVYdXJoXzlMRzE5MlRvRnBORmw1V09OTUJIR1FTcjFqX1g0bzRzUVkxaGQ5Q3pES01jNlFtU3ZyNjlsQW4wR0l1RFJpd2RvQ1dYei1NYjN4a0Jia25meXN6T1RhMFhKVzQ4VkVVQU5rSmN5b2g4d0E?oc=5",
+      "source": "vtcnews.vn",
+      "published": "2026-12-16T09:57:24Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Thông tin cải cách tiền lương, thu nhập - Báo Tiền Phong",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX01fRFhmSXZTMzZCUzR3TEtVQUVUdVBiVzAxTzdvT3BYTFdlMFhBY1FMQ0pMdWdRcC04YkJUbWJKU3ZESWYtN0hrVDhtRXgtNFNRNFF5UUpNRGFtdEIwa3phaEFxR1hyeDhqLXprQy04eTl6bVZTalBBWmhOb3BXdQ?oc=5",
+      "source": "Báo Tiền Phong",
+      "published": "2026-12-16T09:35:19Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Bộ Nội vụ xác định những mục tiêu trọng tâm cho thị trường lao động năm 2027 - Tạp chí Doanh nghiệp và Hội nhập",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXlRSXd5UWdKdWFWUno0R3N3NTJoM044NDhiSHR0R2FGOXBGM0ZJRFpFcFJlemoxNWtueEY0TF9yWm5TOFdvWXdzcWZUWUt2ZDRaR2c3NTJBdnZJd3Q0X0pKRFp1Q2hiSkFZbm9wcG9XYzlKTnBNb052REV3MXhidVNrWTB5S0ZfbXpYQVYwMjdCTlRLTmpVRFM5OEFJWDVHNzhqVlctX0JWUlY1RE9QN0tzbXBDYUphbmc?oc=5",
+      "source": "Tạp chí Doanh nghiệp và Hội nhập",
+      "published": "2026-12-16T09:17:00Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Thu nhập lao động Việt Nam hơn 9 triệu/tháng, lương tối thiểu lại sắp tăng - Sputnik Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlNyUTJEdE1tUmdzUVFvNHVrTm9NRm90Tlg0dEtrdTB5dDdYTl9zQ3FELTJ4OEIzMGpIZDNFWG0teWRmRE43d0dwRDZZVWhscHk0NUZZSTNLNkhaWFlORnVseUhsaGR4eTYxLV91YmdNc0lMSDdmNG1kWUQwblZiVmFOakR6aUZnZF9hZFlQQUxaQjlCRnpiTzlEMGMxZkxDcnVkY2JNRWczSDNJQ3NmWjRMTzk?oc=5",
+      "source": "Sputnik Việt Nam",
+      "published": "2026-12-16T08:14:17Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Nâng cao chất lượng lao động, đưa năng suất thành động lực tăng trưởng - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkRKZkVMUldfQ2R3cnhhNzdXLUhQdGc4WXBzM2ZUSDJkdjljQ0FiT01VVDBnelJCN0tFSDFBcUtKRWREaU9lSG5UTl84aHh5RUlRdk81RVY5clBkT21lUERacWlvbWk3M1Y4Q2VHRWxXT0lDNEpzU0tWWFAtdTFwTEk4VWplRm83MjBObm5IOW15bmpXQXY4?oc=5",
       "source": "Vietnam.vn",
-      "published": "2026-12-15T09:06:05Z",
-      "topic": "Tuyển dụng / lao động",
+      "published": "2026-12-16T06:58:46Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "A renda dos trabalhadores ultrapassa 9 milhões de VND por mês, e o desemprego permanece em 2,22%. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTl9MbEdNWXVwUU5YWkVwQWZPSmhzeG9wbU8wRVZfbUpJa2NLLUxSbkJQOE9Xcm4wS3AzUk9mVTFRWG9HM3B2N1JIQlN2UXczOWtGb1I0ZGZXWVJ6ZGxpd25aZ2FPV1FhTWptZWV2RWJUMzBhTVFRS2xwaUVVRF9sNXNRUzQxeUlpMjRlcWRQN0tFd1hJRE1ZdGxkQ3VoaUk?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-16T06:14:23Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Chuẩn bị thị trường lao động Việt Nam cho kỷ nguyên AI - Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0ZaQm5oSHgyX1A4OXJBT3ZKX0R2Uk9zUVdfZVVNb2IxMU9vTzFKSzg4eFFPZFhlOHRSUl9MYU40Z2RhUUtTYW5RQUlzMGZfcEpXTEJiaWlNRW9IRXJVY1FjUXU0d0VYNlUyWTNKVnlyc1JBczdnYWtJTURyS3VQN09aSmlrWXVKbmV6Z0ZRQjZvTXp0TVlFaTY0bEVvcVRJckRqcUlxeHlwbHNnV3RTQW1GbzhnVm8?oc=5",
+      "source": "Báo Dân trí",
+      "published": "2026-12-16T04:37:49Z",
+      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -28,15 +91,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHY0aWtPdEJ4MFBrcnIyX3MwRE1IT1dkelZUNGEtRlJPR2Rlbi1PZDAxUDRXYVl1VDNFSG1BSzVzb2ZZZW8xTWg1dkRKTlFuZWN2TFNERjBIY0d0U1lrUmh1VGNRZngxTks5QzBQTEkxbkdBSE41NFp5eGlkVEE4a25VMHZpTmRjV2VYc091YmhwX1pXYXYtQ1JMR05qcXpUZk9B?oc=5",
       "source": "Tin tức 24h",
       "published": "2026-12-15T01:00:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Lương gần 1 triệu đồng/ngày vẫn không có người làm, doanh nghiệp Việt đau đầu tìm lao động - Docnhanh.vn",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2k5QU9JZlNTck5NbkR0OTR3d3RKeTFKdHUyT2hRR2xPclRybXRfSDFSV3NjNmFBR29iaWd4OUdGaEI4V0pTQUFYQm5ucVo2VGtIV000UTF6UkptWFVZc3pNdmw2N0pCaWZ4RThJdWxvS0xLRFA1S2w3aE1RS09ENFI0cFAxODR0RWx1cFBtMEFtNjROVjk2SG92ZTA5WVFyZDAyLXR6UV9uWnBOamhsdlFoaTVkcC1Ld0F3cEZ0VElLYVYxZ05iUUtn?oc=5",
-      "source": "Docnhanh.vn",
-      "published": "2026-12-14T02:36:00Z",
       "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -60,29 +114,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thành phố Hồ Chí Minh: Nhu cầu tuyển dụng tăng cao trong tháng cuối năm 2026 - chinhsachcuocsong.vnanet.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYnREOFZvaEJrMHNCa21tZURGTUtLb0xBMy1lcjB0R3dKbTRkX3huY0JTWmoweFpJaGlVUHJkVi1pakJ2WkIweUVUV0pKLTh2YTFxSGl6UnFsbm5XdFZSUVJNSURNSllBblFvSkF4Y3lyNmFyaXhMZGF1Y2FhaUZMSVlCWWRWQWlVOHZPbmZvLWs2VXlla3BTVE1WRUo0TlI5eEtUbWRnUGdnUk91T0pMMkdiSE90MzQ5LVZXUE9UMlM?oc=5",
-      "source": "chinhsachcuocsong.vnanet.vn",
-      "published": "2026-12-11T12:42:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Thị trường lao động sẽ tiếp tục đối mặt với nhiều khó khăn, thách thức - Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEtKV1ZkSGs3WEdNVEhuQzhLUk1NUEt6S2NfUTd5OHlQNG5SN2VVaVBZLXVqNVNUbEpIRzFCMk8weEFSS3lvN0xjTS1ERElySXNhNHlPNGx0empDd20yT0tOeGNZUGowOTRxeHBuNDBwVTFGWXhLN3k3aHFWNDBORHBjc3FJdXFrbmUzRWY4Vm1TekZRSGh4UTRFX3ctczdueWNPTVRR?oc=5",
       "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "published": "2026-12-11T08:00:00Z",
       "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Thị trường lao động cuối năm lệch pha cung cầu - Tạp chí Doanh nghiệp & Đầu tư",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzlneWItRlUxUUxZWUlISHhrcWlHQ3EtM2VVMnlBQjAxYnJQb1dEM3h6MFRyVXRFLVJldGtSRUtNWGd3STZYa011Q2d6ancwc2FmTGZ1YnhnMDBVdXlpSERQM0dfX2F1VDllWF9EZ0I5UXZnVDBod1cwTV9lQmVTbDlyT3ZaYlczZHRSTW9IZGY0T3ZDV1FaUw?oc=5",
-      "source": "Tạp chí Doanh nghiệp & Đầu tư",
-      "published": "2026-12-11T04:28:00Z",
-      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -114,15 +150,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Bộ trưởng Nội vụ thông tin tiến độ xây dựng đề án cải cách tiền lương - Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVUxZHJoS2VtbUlNWkVpUEM5aElWcVdaeFhPUlZmX1VEMkg2SDRnN2E5OUVOOTlBeGl5dzRQSnl3UHp0cUJsNjIzcHFubTNLS1hoRGJXa2ZsRXJSZzBYYVlaNEtrLXhWMXNxXzBmbnkzTXBSVFhEVXJzdWdPVFRndHRidXVYTzMtTjROaFF0dGtPZGt6Q3oweEI5OTctN01rZEVKVHFNeURlWTJqaDJOV25FWjR4YzZrbTVzVw?oc=5",
-      "source": "Báo Dân trí",
-      "published": "2026-12-02T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Nhóm ngành có nhu cầu lao động tăng đến 6% trong quý IV/2026 - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpleGZXc3lEM0liaTVFMnBnaVdxXzc2THpxbTkyNjI2S3EzTE1WS21hRXFkemd2WW45NWh1RU5fczlSVUxQaU1JZ2ozWjAzYjY3ZDYwbDR4N2kwTTB0MDA5elRUYkNZZ1M0ei1VLS12MFdkamFURjB1ZkRnaGU1eEY5WDExNEZDZml1OFhreFNNMWw0dEpTSVlFVXVzQQ?oc=5",
       "source": "Laodong.vn",
@@ -132,29 +159,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Mức lương cao nhất Việt Nam năm 2026 là hơn 1,5 tỷ đồng/tháng, tại một doanh nghiệp lĩnh vực tài chính -ngân hàng - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSUduQUFpdnR3WXRMVEx5dUx2c2FNdEdYcFE1a21hajFVaGpOZnZRNTliM2p3RHR0UGpwdlp1UHhYYi1LU21uLVlTbFBQNElWd3RwMi1MQk8xaEFCMzdDTDI5d3N2M0lSb2hPNVE1UG10cGZHU0d6QVZVaEdxaGVyTUllLURHS3V1VEVPZGJUbGhBbXpoekFZUTFYWUpTbGxEUGR1OUpFeEd6dGFabjhxa2RHQ2ZDYlV3M0pENk1obTg2eDdKa2RvcWNfWWRSSUpWc1dZMXBJUjVVVXdDeDNBZ3YtS2Y?oc=5",
-      "source": "CafeF",
+      "title": "Bộ trưởng Nội vụ thông tin tiến độ xây dựng đề án cải cách tiền lương - Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVUxZHJoS2VtbUlNWkVpUEM5aElWcVdaeFhPUlZmX1VEMkg2SDRnN2E5OUVOOTlBeGl5dzRQSnl3UHp0cUJsNjIzcHFubTNLS1hoRGJXa2ZsRXJSZzBYYVlaNEtrLXhWMXNxXzBmbnkzTXBSVFhEVXJzdWdPVFRndHRidXVYTzMtTjROaFF0dGtPZGt6Q3oweEI5OTctN01rZEVKVHFNeURlWTJqaDJOV25FWjR4YzZrbTVzVw?oc=5",
+      "source": "Báo Dân trí",
       "published": "2026-12-02T08:00:00Z",
       "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Thị trường lao động 2027: Nhu cầu tuyển dụng tiếp tục “nóng”? - Dak Lak 24h",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUs2My0wZG9Fc3BOLVBkOWxqR3JvN1l3MU9hSnVxQXJ6Q01WSGEwRlhGRDBucXp6Q3NTR2VJYkpUTXdmczlFSUo5dHpGWFhuVzhfcWVESXVTanFNWExBOUxUN0hBMXFjVk8wUWoxc1hSM1hKRlpBZ2FtLTNkclJ5eklGNml3Nk1SNzNnbzc3UlU0cHVTSHVuSk1ReDVveTFQSUZXaA?oc=5",
-      "source": "Dak Lak 24h",
-      "published": "2026-12-01T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Học nghề đón đầu nhu cầu nhân lực của doanh nghiệp tại thành phố Bắc Ninh - Vietnam+ (VietnamPlus)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGFvUkZ0MF9fVkNfUXliamFtYWd6TndremRETl9NSWxoUW0zLWhtc0kzYTFxZXFLWkNnVnNHWTM3SXhrOElrWXlCa0tvVjRhclQ2emdFZm1yZ01GRFBEQmpRM0xZU1UzZ0lyRDlyZUQwbTBFMzByUklhbi1DakJjcGwwU3pVWHJqclV4b0JEY2ZLa21NWWVycHZVcEtoYUZlVGN0MnVQMm5LLXRLUU5DS3dsU1hDWUU?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "published": "2026-11-29T08:00:00Z",
-      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -168,19 +177,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nghiệp tăng lương vẫn khó tuyển lao động kỹ thuật - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTEFXTUtOUGdQbThDSjk4a3VJYU5JblBab2xiQmZ2REcxZDRkV0YzZ2tDTjBtaDBCOGhiRGhjQ1ZNRldYUW5aM2dnSThfQ20wY3pQbnB5ZWtkUUNmNThvWE5hb1JYeENuNmE5YzlNRzRHalNLVFNqSHJraDE0c2Ixa2RzUzlweFE0dTY4NDc3d2t1UzFZSnF5TUtyelc?oc=5",
-      "source": "Laodong.vn",
-      "published": "2026-11-28T08:00:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Thị trường lao động Việt Nam 2027: Xu hướng tăng lương và dự báo các lĩnh vực \"hot\" - VTV.vn",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkdQWFlBWkY4enBIS0tTeTVWQXpDRXJ1YlZBVXltN0s0ek9NU2gtdWR5eDg2QVAwQ1g0NHNFdm9zX2NxX2k0WTBndGJCY0x2QzZUYzVEQUE0UElxMDlQbm9MX2dLZXE3TGVGd3JzellwdlNyZkdFUmJxQWlaVm5QWkgtcXNMZXk1aXV3WWJ2T21aYU9lZjNWbHh1cHp6Y0gxQUg0UkloME1mUUdOOEdnSExQUC1fckhmSkE?oc=5",
       "source": "VTV.vn",
-      "published": "2026-11-28T04:51:00Z",
+      "published": "2026-11-28T08:00:00Z",
       "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -189,7 +189,7 @@
       "title": "Gắn đào tạo với doanh nghiệp, nâng cao chất lượng nhân lực trong chuỗi sản xuất toàn cầu - Baodautu.vn",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeC1oRVhTc3VXV29lb3J3cEUyU29CS0prbUNNcjhHaGNnX1FJNXFUOFdkT1pENURqbGxhZ25rRHBHRHVXcnhWSTJBZFFid3RHYW96UlFyMU51SUZhOXRxR2tXUGthbmVqYTh0cnlXQXdQY0J3SGo3TkxyMVFEd2MyZnpmNUNBcmhkSnBSZVRqT3VGTm9RZGgtTVpHTDZFbmlkNnVISzJONFpIMjhlZFM1X0VCVE1YMmNxeDZNUQ?oc=5",
       "source": "Baodautu.vn",
-      "published": "2026-11-27T08:24:00Z",
+      "published": "2026-11-27T08:00:00Z",
       "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -222,38 +222,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nghiệp Hà Tĩnh thiếu lao động dù lương hấp dẫn - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDhoREVjeFByTjZUdDB1eHl2U0tnbkwyVkY4R1hfUnRKbE13QjNsSWJ4MkVGTE1FY1FRSlh1eGNiYWFJeHN4V01fdkc0THg5ZFJYWmc0TkNoOG5peGlLOVdqSDVxVTlBa1JFTzV0UWRFaXpfbE5LNHZsamc4aW1nRG9PQkI1OHlMRHpDVHl4REtFSnRRLUNiYQ?oc=5",
-      "source": "Laodong.vn",
-      "published": "2026-11-26T08:00:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Thị trường lao động cuối năm: Đầu việc tăng vẫn khó tuyển người - Báo Tin tức và Dân tộc - TTXVN",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWXE4RkZOc2dkeFFabWY1aG1NYXp4cWJIeUs1OURUY1ppWE5BRG1HOXd2SlozeFAtUWt6b0FzWUlGc2ZSUTZON3lGTDZBZEczWGZVOUxxTFdWSENjdk1JeGV6bVA4bzJLVVdWUmFYTHVYOXNaSHRYa1ZoQlJQa1JSM3VIQ3hZMFVKYjVIV21CWnF0M0Q2WkprOHN6dklrOGZNY0E?oc=5",
       "source": "Báo Tin tức và Dân tộc - TTXVN",
       "published": "2026-11-23T08:00:00Z",
       "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Bảo đảm hài hòa lợi ích - Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScXFfUUhRUEtHTnVaM3M0UTRWN0xjMGJiY0ZianNrRXdMWjBBeFJYcFk1YWxZRVZKZnl3X0txV285VWtySmtrdWVfN0JZQnJPb3VQT2hvX1I0VWZWY3c5dVRJQWczcUR4aTNN?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "published": "2026-11-21T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Đào tạo linh hoạt, phát triển thị trường lao động, tạo việc làm cho thanh niên - Baodautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmxMeFVQYTlscFd1T2NBOVhqYWdmeFRMTmpZVkRtVkZOLUUwYVRRTDBtSkxFMDRPdFR0MGRObnE2WDZ5NHZWSDZscEV3UXYzQXlNUm9NQU15UU5QdnhBR1lMcVV3bTFydkhvQXd4OS16VUUtTmNYakNrQXp5d2VVeDUyN3FhbDhGd3VSRWo2cUdxMkRnYUlDYW5wLVRMYzhnSV80dDBRRFVvdDRrUEE?oc=5",
-      "source": "Baodautu.vn",
-      "published": "2026-11-14T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -276,6 +249,24 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "Doanh nghiệp gặp khó trong tuyển dụng tại Hải Phòng - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWlmTEdGRkYyNkNLVThENW11bllNcXNWVmZLYTVJLVF1Y2JQM3hhaHVqQm13UWpLbzBpQ3FhSmQzNjhmM0F3S2lYb0ZXcmFYNllEUUkxMEJXQXpncnNHSTVRQkFNZ1NTeElnR19KeWVkVWFKUWc2VUpRc0VqNTBPYWQyN2NkSl9CU3FZTDhJUTh0NG9nWGk4?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-11-03T08:00:00Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Doanh nghiệp đẩy mạnh sản xuất, tăng tuyển dụng lao động - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHJ0eEphWENEWjNHUnkwNi1uU1NzN3BQcEFhNHBvV2ViZHJBdUpLb1ZIZ09mNlh0MVZsem5LTm0wY0RNeTllZVFUS3g5ZzlCcEcxOTkzdDh6aXVLTWxsYV9EVGs5elZnMGljN1BvMmJpR3hwdnlWOGxnb2tEWWc1X0ZCSnBMUHJUdU5xS2JEb2Z3Sm8?oc=5",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "published": "2026-10-25T07:00:00Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "Thị trường lao động cuối năm: Đầu việc tăng vẫn khó tuyển người - Báo Thanh tra",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzdXM0s4cU53Z2ZYZEJQdEVFTXRZYjBtZ1hqZVhVb01kVTNVMG50UElpTDY4OUVLT2hVQzVfbHRNVzBYeG9zNGJ6YVo0WUhsT2t2U1RLVmVCbEQtMUY2X01qUFBYX0docEdybDNtd18yX1FyS00xcGpaTllGUlVnVGYyYkVmMEJfaTFQUEVla2F2NGZMMGtUZ1ZZNTZtTEFDQjN2NWN3czJ3YUJBdjdJV1FMU1dwTGNRaXhz?oc=5",
       "source": "Báo Thanh tra",
@@ -285,11 +276,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Những tín hiệu tích cực của thị trường lao động trong 9 tháng năm 2026 – General Statistics Office of Vietnam - General Statistics Office of Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHJCUTJleWhSMTdmUE1jWG1CZWJTNGQ2TE9VNnM1U21IZnlmWTcwVTdhZzctZ25SR2p1clNERHF1R2RfOEkzdTVfSDRkNHN2T3Q0a1pxUV8xOERjclBaT3RiR0VHZ1R1Qmt1NVNZQTMxanNxbFR1UDRXc1hzOHY4VU5vX2VXNWtnSFBBVnlnWmdBU0xjYjROd2tFTU80NjVjR3pmNWIyM1lsY0ZQVWFaRkZDZFAzZw?oc=5",
-      "source": "General Statistics Office of Vietnam",
-      "published": "2026-10-12T03:06:04Z",
-      "topic": "Nhân sự / tiền lương",
+      "title": "Thiếu lao động, nhiều doanh nghiệp ở Hải Phòng huy động công nhân tăng ca - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkM2UUx4aHFOeklUa2Z1N2oweFE5dDBKLTFHbU1vMEdqcW9oTk9OOGtaTjlKcUF0b3BxcTc4M0JjdUg1SHZVU2xlZGYyVV9Qdk53RER4VGpheUhpa0xjeEJ0WkNSd0tMV0JEMDdQYVItUjZpYzlUNHlzWjVTS2ZBa2tQMlg2V3NXbDVEYnRSZ3pNSFYtWXJ4Y2NrMzZYWmZaZ0haRXo4SmVDTm53MGU1bVhVRQ?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-10-22T07:00:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -312,19 +303,19 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thông cáo báo chí về tình hình lao động, việc làm quý III và 9 tháng năm 2026 – General Statistics Office of Vietnam - General Statistics Office of Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUldFaHNFX0gyUVV5NVp4M0pQLUNkTkJnX0ViX3NGZG84ZVNINDI4X2hnWGxudHY4X0hiODNyeHRYOXR0ZGROamY1VjNkRW11d05zZFFMcW1mNExDem5xYi1tUW9obzF4amNRSjhPbHZyc2xIZUZnMVZMWmpJYWwydkxTRVZyNU5XU09SX3pGOVk0TW1PVnpENXpoM1FmUHNXQkU4TUVLZ290UGRMNkpKZlFhSkl6ci14SWU4Y2lncEdaZkE?oc=5",
-      "source": "General Statistics Office of Vietnam",
-      "published": "2026-10-03T07:00:00Z",
-      "topic": "Nhân sự / tiền lương",
+      "title": "Thị trường lao động cuối năm: Đầu việc tăng vẫn khó tuyển người - Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYmI2NFY2cWJobWNoakVBQllzaWRBWGZZakZtc3NkdWVJenItSl9JQmdSTHRfMGxsUTFvWU5KdVRWMEVYb1ZXVEhrR3B1blpZODZRNEk2U0Z2cnlCdGhpVWg1MmJscjBENEtMaVozRGJrcThjN2l0Tmhpc0lpVDFIRXVSdngtLWVlc3hRd3FhYllnWlg0U0VyUGxvdVdyLXVWaVV2ZTFyUUh2eDhvSmZrUVpDOE5sSW9pcXNpckpaZHVQQUVIZ1ZYUnZhZ3Rfa2NH?oc=5",
+      "source": "Báo Dân trí",
+      "published": "2026-10-06T07:00:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Cải cách tiền lương gắn với vị trí việc làm và biến động thị trường lao động - https://phapluatphattrien.vn/",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPempyRV9raTNLWDRMWXlyVTJFMVAzd1FQRzRXbU5HMXUxV1pNdkhFTnJEZ1Fma29iVDgzT0lkX3U5am9ReTJJOHhibzRoRnZRVDdrZ0k4Nk03am9LX3l1bE5MYU1CaWY4cTY2UExCMDNRMFJtLUhqQmtORkdJc2t1UFJzS1dPcVllWF9iV3F4cEJMVWZVUjJDZkt5V0NLWGJDc2hlSExGYXFqRllURDJ0eGtnNEhaSk0?oc=5",
-      "source": "https://phapluatphattrien.vn/",
-      "published": "2026-09-23T07:00:00Z",
+      "title": "Thông cáo báo chí về tình hình lao động, việc làm quý III và 9 tháng năm 2026 – General Statistics Office of Vietnam - General Statistics Office of Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUldFaHNFX0gyUVV5NVp4M0pQLUNkTkJnX0ViX3NGZG84ZVNINDI4X2hnWGxudHY4X0hiODNyeHRYOXR0ZGROamY1VjNkRW11d05zZFFMcW1mNExDem5xYi1tUW9obzF4amNRSjhPbHZyc2xIZUZnMVZMWmpJYWwydkxTRVZyNU5XU09SX3pGOVk0TW1PVnpENXpoM1FmUHNXQkU4TUVLZ290UGRMNkpKZlFhSkl6ci14SWU4Y2lncEdaZkE?oc=5",
+      "source": "General Statistics Office of Vietnam",
+      "published": "2026-10-03T07:00:00Z",
       "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -335,6 +326,24 @@
       "source": "https://tcnnld.vn/",
       "published": "2026-09-12T07:00:00Z",
       "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Thị trường lao động nửa cuối năm 2026: Đầu việc tăng, tuyển người vẫn khó - BÁO SÀI GÒN GIẢI PHÓNG",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWRxZm5fTUFscFBfcW1iSlZucHN6XzhCb3dlY0V4cWUzVVhVd00zZ0RFUFRScThGLWt5TE41MVpLYVI4ZS1jUEVZVURscEhoZUVrMU1uYjkyQWxNUTVyRkgtRkhySFRjRjE0dlF6Q24zbTVsY1VyR0JIRXNMRF9YYU5uaVZyMlZwai1wMTZmbHVKbUNBYkhmamVJMlc1c3N5alN3LUYyMXdMN2ljSHZQMw?oc=5",
+      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+      "published": "2026-08-15T07:00:00Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Nhu cầu tuyển dụng lao động có thể tăng mạnh trong 5 tháng cuối năm - Báo Đại biểu Nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2dFMDMxVjM4N3dNN2g0Z0VjazBabkUxN2dtekk2em4yTTZmUDRPS0cyTTlsYjlZX0JEM1F5djdpQ3B4b243WC1Od1ZYcVFvOHAwaHJ3MzllbjZHQnZDMGRNN1c5d1VjT3Y5cXVlbnlmWGoyZ28xeDI1eTlONGtjTEVqc1B4bVlzQUJ6ZWRCMXJTZ0t2TFhLMFQ4QXdnN2dZc0sxUWMwa21iWU0?oc=5",
+      "source": "Báo Đại biểu Nhân dân",
+      "published": "2026-07-26T07:00:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
