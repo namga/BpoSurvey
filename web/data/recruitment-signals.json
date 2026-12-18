@@ -1,22 +1,13 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-17T07:00:11Z",
+  "updatedAt": "2026-12-18T06:23:37Z",
   "provider": "Google News RSS",
-  "itemCount": 26,
+  "itemCount": 30,
   "items": [
     {
-      "title": "Sôi động thị trường việc làm | Việt Nam hôm nay - VTVgo",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5JYVRBd3VxUlNYaXp3RmI4dHpSOHFPWklhdjU3Smg4SUg3US0yWjJkbFE1U1E2dEhYc0VkbUU3SkI?oc=5",
-      "source": "VTVgo",
-      "published": "2026-12-14T00:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Vinfast Hà Tĩnh tuyển 3.000 lao động, sàn giao dịch nóng lên trước giờ G - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnZ5aTJ1bFFidXpmRkJHUWd4UGJRZ2pJVWFkQXNZeWsyVURqelFsOFVxazBPdDJHOC1yZHZNT21xU1F3Qm50ZnM5TGJxcENiTnJfanBqekh4X0V2U3k3b19nbDdEU183alZUWnJaTXROLXdXS0IzNlI5QS1ONjRrU19xQ3FKMzU2aHZaeDFZUDd1N25RLThJRmNNN0Qtb25qbUtqdHJBcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZ3WkYyWlF4aDhCOGJKWXRMZE02YzZ2dDd0cWMxNEdTb2cyR3plVUtoUFROR05VNzk4VW9MVDVobFpVYzZIWndsUnlwZTNTRVl3SUZBOWtrSEVwb0ZRR1hUSkJGVmtMTHExOENjaTRXWkprVGJYQnpES0pMV2VCbW5jeEdsTGtWU3JPcUpkZWtZQUpCbjhESklCdmM5S2xjODBZTHJ3?oc=5",
       "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "published": "2026-12-09T08:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
@@ -114,15 +105,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nghiệp tăng tuyển dụng cuối năm, dự báo “khát” nhân sự logistics - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFpHVGR6VG03QWZZYnQ0WXV5ZWxYaUM1LXlQejlMRldWb0RuNUJOTmdkV0dJaS1LVUVFYmYyM0tJV0lnWW1yWm13a2ptakYxRzZWYVF1VXFPVmhGd2pxYTNuaDlxc05RUk85RWluTkplc0x3MU81eGViTngxTnhtVm5vU3dtbGdtX1lZalNvVldwUE9PaU93aTF3YVFDRUFERTl1bEo0SC1Da2JOM3hVNzFTaWlfWWlYWmlxWjh3?oc=5",
-      "source": "Tổng Liên Đoàn Lao Động Việt Nam",
-      "published": "2026-09-19T07:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Cuộc đua tìm kiếm nguồn nhân lực của các doanh nghiệp tại Bắc Ninh - Thuonghieucongluan.com.vn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWE4QWVYS25QRFNDQS1HVVpvLVJqUnFVMTBDRVd0SHRMdDV6eThRbnVXeDVrcFp6RU5mS2V4MTFpMUN2NUxHUVpuRnVyQXE0bE45ZzZHU2lYemRNQ0tuSWlhczNvcFNZWlFZN3U1YlV0OWhncXdZUzFtRjVOSDExNEh5bW1SbGlEQ0RhdVUwYVlzakg4RnJTRUx5cFlnWk40N0lLQ0JFbzVHajdadjE3T1ZJWQ?oc=5",
       "source": "Thuonghieucongluan.com.vn",
@@ -132,10 +114,28 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "Top các công ty logistics ở Việt Nam lớn nhất hiện nay - Vieclam24h",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTloxRjZpYmYwaXJXWFVMbm1vUHp2LXByaGZtQkgwQ216TS1WNnRmaFliR1VJTEs4MThIM0N6eHA4RHBaSVZEUTF6S0cwcjBwSnZIYmlzLVNZYXVkcm9KaS1NaWxoQmpLaE02OWR2VEQ3aS1IR2hmdWV1czJyTGl5STFPQWp4ZE4tekVj?oc=5",
+      "source": "Vieclam24h",
+      "published": "2026-09-10T15:04:36Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "VinCons chọn “lối đi khó” xây dựng lực lượng cơ hữu 200.000 người để đi đường xa - Baodautu.vn",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU44ZkpIU1BNTEFMX0ZsdElhVXZuTkN2SEk5bUlnOW5uYThydDc2cGsxRVoyVFJSekwzUlVaX1BKOWpsSHR3cTVrVWxWdGVTeUxnT0VnZmhod1RwX1ZFYkZuR01XUndTTWhYLTVMemZMNWlKTVJJaFdDNUdmQzV4dXlVZE92ODdqNFZiMGtuWC1NME5mTkg4aHg3QXVmUXJDMmgwclBFZVpyTHZKWG9F?oc=5",
       "source": "Baodautu.vn",
       "published": "2026-09-07T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "CEO VinCons tiết lộ 100.000 công nhân tuyển mới từ vùng nông thôn, miền núi, không lấy của doanh nghiệp khác - Tạp chí Nhịp sống thị trường",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlJ4cVQ0RTVmX2pOeDVXa0NqNGdHVDVlZDJ1bnhjWW02RThxUnZyVEtUbXE3eTJZVGxjeDZCaTY0b3NUN0RvRmRROFRtbHJoZHU4bFg4UThEUHdQWDZVNnlXX1gxWjZ4TmxFTWRfSndMdk9SVXNmLVRURk9VcEJ2OHNzdkpWNGFGb3ZaMUM4WG56WlNaWjFjQ0FzLWtNTXdNZDdzM0JOYks0T2tEWnQ0bm5rZThza3NJOWUzMFNsQkxQWmdhdXBWZ1hQd1pSLUhreHB3aFd4aU4?oc=5",
+      "source": "Tạp chí Nhịp sống thị trường",
+      "published": "2026-09-04T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -159,10 +159,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Nhu cầu tuyển dụng lao động có thể tăng mạnh trong 5 tháng cuối năm - Báo Đại biểu Nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2dFMDMxVjM4N3dNN2g0Z0VjazBabkUxN2dtekk2em4yTTZmUDRPS0cyTTlsYjlZX0JEM1F5djdpQ3B4b243WC1Od1ZYcVFvOHAwaHJ3MzllbjZHQnZDMGRNN1c5d1VjT3Y5cXVlbnlmWGoyZ28xeDI1eTlONGtjTEVqc1B4bVlzQUJ6ZWRCMXJTZ0t2TFhLMFQ4QXdnN2dZc0sxUWMwa21iWU0?oc=5",
-      "source": "Báo Đại biểu Nhân dân",
-      "published": "2026-07-26T07:00:00Z",
+      "title": "Gần 14.000 việc làm đang chờ người lao động ứng tuyển - Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk9UUUZXRFpGWXlUMmZpdXdPTWpnNHktU2x5WUNqbUJYSU1rbEpHdDFfWjF0czRod0VvSDhad0xaQl9GNXNjcnNwa0xPdGxFT2FxekFSZzRYbGFRM0FCV2QtS2VCUVRaMW84R0M0dEk2eWVKV0tuUnl0b094czFpc3JUZkE0bFFTay1Sb3BKV3RXY3hjTWpCcXI0MnN2ZU44UHE0MXU2enFhZVJOYXNtMkRsbjk?oc=5",
+      "source": "Báo Dân trí",
+      "published": "2026-07-11T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -186,9 +186,9 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "TTI tuyển dụng vị trí nào? Mức lương theo từng vị trí tại Techtronic Industries - Việc Làm 24h",
+      "title": "TTI tuyển dụng vị trí nào? Mức lương theo từng vị trí tại Techtronic Industries - Vieclam24h",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkRFRZRnB2akFHbmNuZG01RnhXeUMtUWdvdjB2WXM2TGxtSV9McDlYUW1HTjVreGtlRlhRTTkyTGktTmZXNXdsY05ubFladV9SNW1TZDRjcWFwbDlZbVU2YXo1c0VqS0w4a1d1ZXQ1NGZ3WTg?oc=5",
-      "source": "Việc Làm 24h",
+      "source": "Vieclam24h",
       "published": "2026-06-03T13:42:58Z",
       "topic": "Kho vận / Logistics",
       "category": "recruitment",
@@ -199,6 +199,33 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMTR4OUEzZC1RNVEtb2taQ0FybkZXTkp4UE5Ga29paTVzbFNteHZpTG5pbkNYRkkzMWtvQ2h6ZjdEa2MtV0J0el9NNjN0VGpqZElVLUVJV0NqdFhEbjhRZUhhUlNScktvU2dvUTA3VmNKbXV3SnloMEhkZFZuZ3N5YUg5bTdGTXd4eTJuanJRN25FVGUtNmJoS3dR?oc=5",
       "source": "Báo Phú Thọ",
       "published": "2026-05-19T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Top 7 cơ hội việc làm tiếng Hàn thu nhập hấp dẫn, hot nhất hiện nay - Việc Làm 24h",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwRzFzeGtxRnVfelVVTnJmRTJnRDBicUM5TlpUYUt4UnQ1NUl3NjB4N0hDb2d2ZFFBM195VUlKRkl0MW1kRFRTTHB4bHhGT0VLdEd3MTJtb2MycWl5ZzZxNkx2UUxEWUlVWkFSbzZEMDBPXzJ3Zzg0dw?oc=5",
+      "source": "Việc Làm 24h",
+      "published": "2026-05-01T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Vinmart tuyển dụng có những yêu cầu gì, mức lương có cao không? - Vieclam24h",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EUTI1WE5HdmtOcW4xOW1oN0YwcG01amVvbTB1eUNxLW55NGx6eGptb3JZcy05MTJtTlptNWthZzllQnMxS0tUdFhrR0pCQ3lkTzdZRVF1Mmpvb2RaOGY4QUV6NUlHNThocHdOLWJ5Nl83SzhPSjBaYw?oc=5",
+      "source": "Vieclam24h",
+      "published": "2026-05-01T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Tuyển dụng lao động ở TPHCM, doanh nghiệp kê bàn ra cổng đón công nhân - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBGLXZpandfRFB5YnZqR0dSTzFxNDVkVlJ3aTF3Z1pUMjdtNDRfWU1RblREVk13ekRCd2FVN0RUcjM5OFQxOFJZXzVNdzVTWDQ5TEg1dF9TVmJvVDFHeWIya09kMDFVNkdWYXBfby1TalVoU0pGa0FqNWtlb2E1R1lORk1rVXdJb0pTcXBWVm9pWmNud3hFc0ZHQWNnazRUS2N3NzVob3BtMnpNUGdr?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-02-28T08:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -217,6 +244,15 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGMyU0p4VkJObUtqQkFZdzhvUGhBb3l1X25zODF3VVdwaHNlZFowdFN3aEFGZVFVejFLUDgtOU04aVN5d3o4QlR1SHFJcjdyNUlMdFdzenIxNVIzT2RpY08tTnpfekNxMVBZeEdsLS00aWZiemdvZUdhbzNMUG1mMkVYMG9ZZURWbXRKSExubUQzZFBNU3ZfU0p3?oc=5",
       "source": "Brands Vietnam",
       "published": "2025-07-14T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "TOP 10+ công ty marketing uy tín nhất tại Việt Nam - Vieclam24h",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03d1d1Y2ticVR6dFB2eFR0bXM3VDN4Q2VyUnZrU2M3dldNcHV2T1huSEdKZ2VPbmRtSm5KZzdNUFBsb3FhUWk5dXliaHVlem9tUFY5VzBtSW5XdVB3ZngxM3BlWHZaaElIc0xRRFlqZy1YMVZmU0Fv?oc=5",
+      "source": "Vieclam24h",
+      "published": "2025-05-01T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
