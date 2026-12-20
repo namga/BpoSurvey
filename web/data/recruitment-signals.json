@@ -1,19 +1,10 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-19T06:00:31Z",
+  "updatedAt": "2026-12-20T05:59:44Z",
   "provider": "Google News RSS",
   "itemCount": 30,
   "items": [
-    {
-      "title": "Sôi động thị trường việc làm | Việt Nam hôm nay - VTVgo",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5JYVRBd3VxUlNYaXp3RmI4dHpSOHFPWklhdjU3Smg4SUg3US0yWjJkbFE1U1E2dEhYc0VkbUU3SkI?oc=5",
-      "source": "VTVgo",
-      "published": "2026-12-18T00:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
     {
       "title": "Vinfast Hà Tĩnh tuyển 3.000 lao động, sàn giao dịch nóng lên trước giờ G - Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZ3WkYyWlF4aDhCOGJKWXRMZE02YzZ2dDd0cWMxNEdTb2cyR3plVUtoUFROR05VNzk4VW9MVDVobFpVYzZIWndsUnlwZTNTRVl3SUZBOWtrSEVwb0ZRR1hUSkJGVmtMTHExOENjaTRXWkprVGJYQnpES0pMV2VCbW5jeEdsTGtWU3JPcUpkZWtZQUpCbjhESklCdmM5S2xjODBZTHJ3?oc=5",
@@ -24,9 +15,9 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Cần tuyển 200.000 công nhân, VinCons đang làm các đại dự án nào? - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTM2TF9KZmp2cy1zdzlQOHBXSmlIOXdhdVdCMU44YUxzaVIxUkNRbW95Rlg1NTB5M0pVcDFFdzB2S0ZRYmNGa1hBS1RIRVdzODJLZjd6NHlMcVMzZXNfcFJKVm1sR1hTMGpSV19sMDBaS2ZHY3lReHI0eHFua20yYnROQmJzRlZnNTdWR1pB?oc=5",
-      "source": "Vietnam.vn",
+      "title": "Cần tuyển 200.000 công nhân, VinCons đang làm các đại dự án nào? - Znews",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVThkYWNsSmJ0RC1VUXJ2NFZDeWhhTkJXTzlMdzF2M1BQMk1TQmlZNFNXS05QWmE0VVhkalF5bXRsWDQ5NERBNHRVdTViQzdGRWxTS0J2M0x3T24yZzVKblZ1c2FUcXYyTUd5dlBwYlpONEM3YjJVY0NfeVp0YmY2bWN3SEx1Wmk5VEVVbU8xU2hGV2lydWxtQVE4QQ?oc=5",
+      "source": "Znews",
       "published": "2026-12-04T08:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
@@ -69,15 +60,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Công ty của tỷ phú Phạm Nhật Vượng tuyển 15.000 lái xe, lái máy trên toàn quốc, thu nhập từ 30-40 triệu đồng/tháng - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN0puZjgxa2NodzdJYVQxdlQ2VFlaTHExWGpELTJndmZxaXlGSHRtbXNjQ3NsR0R3MHR5VHBMT1B5S3J6MklvZ2RIeVRGYVpZb3BDaElnNGY2VkdPaXVwSUtQZmhpMVlUU2J3bGc3YzZtbVBTNGUyUDBheG1FUWdDRHdFZGhOSU81eFdpZWN5U2VGTzZ1VlhBVHl0M0xyOU5namxORkU2dWFOOWp0dTluZzJ4SFpiQjJfWkVmbnk0dEhQcWtMMEFEZ2M4Q2REUmxwREMwZk5lQmhQRnNad2RhVEdVLU1BQQ?oc=5",
-      "source": "CafeF",
-      "published": "2026-11-16T08:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Huế thông báo tuyển dụng 71 công chức: Điều kiện dự tuyển ra sao? - Người Quan Sát",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaC00ajhNdlV0cDlYMjV0NGxab3NFMnBkbXY3RzF1eTdjb0Y0Z0lWZUpjVUxZM0pYUG5QN3BrSUw4cjJCejI3aDNCYUFYMUlZcDZSVFpYZ2hvMWNLZF9IbExnSUd1SXdybzBwUHhSZENoZTF0VjJpem5hX3Z6V0U2SU9KX1R4eXgycUdGQlQxeEtmRFc5MlJjNWhkbENpNjRS?oc=5",
       "source": "Người Quan Sát",
@@ -100,6 +82,24 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1hTVFrMGJqMzdSTXNYSFR3Ni10Nml6dEZWaDBYRU1uZ1Rld1A5Vjh6WlRVa0g3WS1yZDNINFd5eE9HX3hsXzQ1SXp5SDNJdlc4NDhOZzlCOTlHQ2VxSEdHazFkeV9aRDFYN0lad3BWZ0syNFktaTZnNFpMUUF1UUsza3ljaG9GdmpKbXlaQ0w4NDZPWWRDS1U3MDdkYTJOb3VoMEE5RmVBUlMxT1MwWFJjYk9QLTQ4MkFoeHA2aXBLSDBaZlpxVlpFLW5BbFU?oc=5",
       "source": "CafeF",
       "published": "2026-11-05T08:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Tỷ phú Phạm Nhật Vượng đang tuyển 30.000 người cùng xây hai siêu đô thị, thu nhập lên tới 50 triệu đồng, ăn ở miễn phí, chưa có tay nghề được đào tạo - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdi11emZMWW55eUMtRjJFRkV1cjdEVlpPRFVHVGI0OEN4RVRmLTR1aXNDYmxldEQ3bWgzT0R3MFZETkVsQnY5bTI0Q2JqanhOVGo3dFF2VDZ3UjNxdUtvLU1qUmlSYWJRY01sQ0FaTUlWcXFHRTVRN0VGcG95REdFRmFKUUdGSlhxaE1wM3hVYnBmS3dKV3RROENBRVhMNWtkMjQxdmQ0RnVrVXI1X1JpdEgyMkY5RW1tY0JZNWI5R3d0b2x1eklmdWlPTFUxTm5TNUdHYWQ4cUhoN3hicm5FcUExazJqY2dRTk0wWFNXcThnZXNxbllvTVU2OHRZX1d2d09JNmFlRllpQ21pWnd5Q2xfdV8tOGg3aFBKajJzQ1BSd3B0REU5Q1ZJNk5TSmt5MjVRRQ?oc=5",
+      "source": "CafeF",
+      "published": "2026-11-03T08:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Đại dự án ở Quảng Ninh đang tuyển dụng hơn 4.000 tài xế lái xe ben - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWtBTDJ5TTZJQTdjY0NZdGh2YTZzN2tkQXp4V281V0RET3hxTmE5Z2lGaHBTMnFCdGdzRFZvdkpqbGw4cU8xUFdsMTNHV1NxMkRRamFyQzJReS1HQjF3SGZhV05IS2thT1ZlX1lwZm9BcGNLNzk1TFBTSG9NamgxTlo2bGpNcExzNU5OTnRnZUIwRVppUWkyOVlpUWVRaUZMR1l6ejRhb0Y5Zw?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-10-26T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -150,6 +150,15 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "Doanh nghiệp tăng tuyển dụng cuối năm, dự báo “khát” nhân sự logistics - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFpHVGR6VG03QWZZYnQ0WXV5ZWxYaUM1LXlQejlMRldWb0RuNUJOTmdkV0dJaS1LVUVFYmYyM0tJV0lnWW1yWm13a2ptakYxRzZWYVF1VXFPVmhGd2pxYTNuaDlxc05RUk85RWluTkplc0x3MU81eGViTngxTnhtVm5vU3dtbGdtX1lZalNvVldwUE9PaU93aTF3YVFDRUFERTl1bEo0SC1Da2JOM3hVNzFTaWlfWWlYWmlxWjh3?oc=5",
+      "source": "Tổng Liên Đoàn Lao Động Việt Nam",
+      "published": "2026-09-19T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "Cuộc đua tìm kiếm nguồn nhân lực của các doanh nghiệp tại Bắc Ninh - Thuonghieucongluan.com.vn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWE4QWVYS25QRFNDQS1HVVpvLVJqUnFVMTBDRVd0SHRMdDV6eThRbnVXeDVrcFp6RU5mS2V4MTFpMUN2NUxHUVpuRnVyQXE0bE45ZzZHU2lYemRNQ0tuSWlhczNvcFNZWlFZN3U1YlV0OWhncXdZUzFtRjVOSDExNEh5bW1SbGlEQ0RhdVUwYVlzakg4RnJTRUx5cFlnWk40N0lLQ0JFbzVHajdadjE3T1ZJWQ?oc=5",
       "source": "Thuonghieucongluan.com.vn",
@@ -168,10 +177,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "TPHCM cần tuyển 12.000 lao động, lương đến 50 triệu đồng/tháng - Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOem9EQ2JqMm9LcktNa05aUGRCcXNiV0dKem5TMHBfTHpSWjNWRl9wdVh5LWgxZjdqWEVkSjZPYzRSbk05eFZaRVdnajZjMEZQUjhmWEs1T2lyXzByeUFDZ0YwS3VZR1luVjNyWHoyelJFR1VPelNwZG9yajBzemhaeVVLXzAzNWNlcWVDSUxqZVFUbjlGdlA2WGNVTW9OOGNBbFoxNFpJZk1OY2plMURIVjNrdHFOOEV1UWlUeE1n?oc=5",
-      "source": "Báo Dân trí",
-      "published": "2026-08-10T07:00:00Z",
+      "title": "VinCons chọn “lối đi khó” xây dựng lực lượng cơ hữu 200.000 người để đi đường xa - Baodautu.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU44ZkpIU1BNTEFMX0ZsdElhVXZuTkN2SEk5bUlnOW5uYThydDc2cGsxRVoyVFJSekwzUlVaX1BKOWpsSHR3cTVrVWxWdGVTeUxnT0VnZmhod1RwX1ZFYkZuR01XUndTTWhYLTVMemZMNWlKTVJJaFdDNUdmQzV4dXlVZE92ODdqNFZiMGtuWC1NME5mTkg4aHg3QXVmUXJDMmgwclBFZVpyTHZKWG9F?oc=5",
+      "source": "Baodautu.vn",
+      "published": "2026-09-07T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -181,15 +190,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTJnRmF1RFI1VEZjckVDdHhvXy02Zk5FMmRRV015dUYxLUY2ZmdKQjg3enEwVmUwNEs2SS1vM055SzZCSGk3RG9yVnJPelNRaTBRM2c4cW9oMjZaZE81ZFl1U3Ziejk2cEM0dk5TcjBfZU9tWTdvVFZsQTB1b29KTFcwaW5IRlFYSG9iS3I0b25qMXd2RHR2NmdBVXFNcHRVci1MM3dPRXYxNC1Ra05rMnhJZmVyaHFQem5DMXdqV2FLMGpKenBLTjFsZG9WSVpkbDRZSTdB?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "published": "2026-08-09T07:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Doanh nghiệp Thành phố Hồ Chí Minh \"đỏ mắt\" tìm ... công nhân - Vietnam+ (VietnamPlus)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXF4S09SY1NLRmJFQmFiY3JmYklYVmlSLUhYYmZFdS1rU3FRaFFOZ2x0RG1sNGhGcWRNN051ek5hTkZ2TW9Oenh3aUpPa0w4NmZlSDV4VWdrSUpmTWRUdnpNd0FhZjdCTml0Z2ZHUjQ5NU5BbFAzTmp4T2RBZXB2NF8xd3ZTN3ZRekVGZjBIMzJwcFZIdUtzc2VoUlotRUU?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "published": "2026-07-06T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -231,9 +231,9 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Top 7 cơ hội việc làm tiếng Hàn thu nhập hấp dẫn, hot nhất hiện nay - Việc Làm 24h",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwRzFzeGtxRnVfelVVTnJmRTJnRDBicUM5TlpUYUt4UnQ1NUl3NjB4N0hDb2d2ZFFBM195VUlKRkl0MW1kRFRTTHB4bHhGT0VLdEd3MTJtb2MycWl5ZzZxNkx2UUxEWUlVWkFSbzZEMDBPXzJ3Zzg0dw?oc=5",
-      "source": "Việc Làm 24h",
+      "title": "TikTok tuyển dụng các vị trí gì? Lương tại TikTok có cao không? - Vieclam24h",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45V2MxQ2dWOWdSem5MNVVBeEdvTWFPMnFNdTRaTUhwcll0VWpPczRqa3dCVExkbWw3TVM4WnlRQTF5NktVQ0JBUGZUUVhnUEVWRXhSd0JVelZxUEt5Z2M5ck5ubzItQUk3RDIxWmlvNHBzM1Y2NEtz?oc=5",
+      "source": "Vieclam24h",
       "published": "2026-05-01T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
