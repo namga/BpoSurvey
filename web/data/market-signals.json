@@ -1,10 +1,55 @@
 {
   "schemaVersion": 2,
   "feed": "market",
-  "updatedAt": "2026-12-23T06:59:06Z",
+  "updatedAt": "2026-12-24T07:13:43Z",
   "provider": "Google News RSS",
-  "itemCount": 53,
+  "itemCount": 52,
   "items": [
+    {
+      "title": "Ngành gỗ lao đao vì thiếu khoảng 80.000 lao động: Doanh nghiệp phải từ chối đơn hàng, khách chuyển sang Trung Quốc, Campuchia, Malaysia - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc08zQ1Atb3FoNm1VR1dKc1dPUmZZWWFVWjczT2hGT0RVN3hiTkZ3LUt1RF9Vd1FRc3pIdE9pT29qLU5SVWs2cWtYNVNHeTlxbFBrOWFRSWd5Y2tEMmRsLWN5dWFXRWtNZEZjM2ZYYkliNnV6aDZ2d1Vlc2ZZWFpWNUE1MnVvNW1aS1hHMW1YcXIwYzBoeG9IZlRNeGs5SjVNWXU4VGRwTWpqWHZ3MFlKOS02ZGZOQzZhczVJYmxDXy1QMlFWR2kwMzV4ZXlPcWJodFhKQ0NPc1dFVG5CLXExUGRoV2tqa3YyTEhvSFBTTlVEcWd6MEs0UUxwUjZtXzg?oc=5",
+      "source": "CafeF",
+      "published": "2026-12-24T01:59:00Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Vì sao năng suất tăng, lương không tăng tương xứng? - VietnamBiz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3pXRkRHcklKVXZQLVpRUEhYdkRnNUlEdElYZ0Q3dHVnaVNJMC1RZk1ZbkhSTHhvRXhGSW5BMHF6SE41RTl4Rk9KQ0Z1WHN2MzVYQjZhdU9CSEpibi1rMWtjMXBiZXJnRk1RSEhSQjZQaGN0Uk1ucjYwRjRVeC1KM2VCNmpkUFJUOTloeGFpOHJobUl4bjNj?oc=5",
+      "source": "VietnamBiz",
+      "published": "2026-12-23T23:50:00Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Doanh nghiệp khát nhân lực, người tìm việc vẫn khó có việc, vì sao? - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWM5cUhJOW4tdENqcTNpeHBkQnJ3dGJ4WGpnMTl5eXl4Q2xweW5ZZEVsR0djLVhzaDFLT1NmRWp5dklWM1ZScElxQ0JOVWRHQzR3aTFyRFUzdU10UmktekRGSW9rR05XZGFwZDRwUmJJYWJlMkdWQll0ODR1RWhhZjJJRTJmVWV3aS1rTWo4b24?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-23T11:04:57Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Tuyển 40.000 lao động trong một năm, nhưng 39.000 người nghỉ việc: Canon Việt Nam đề xuất nới trần làm thêm giờ - Kenh14.vn",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaUFIbWp1ZlFYZy1JeE9rUWNIRjZwZWJXQnFkUW51YW5LVUtDejcxVDBPN1FhUE5jS2FUNmNrd3BLTE01WjNmbFpSQW1JeEkyczRabHR0cnQ3M00wbHlkOEdVZUNBcWpwUFh2R19HWnZfSi1EV2VYb1JxUXNzYzM2UWY5ZjVGT1lWclFuUngzVnZoWUxQTzNHOEN6LXVsYUNHMDNVMUxFcnJQZmYxd0pLZ2F4TjZDal9EWjl0bWF0Y0gzSWd6NXd4cmIzajFnTDhjeXppLXNJeTl1b3ZjdFRoUWN3?oc=5",
+      "source": "Kenh14.vn",
+      "published": "2026-12-23T10:41:00Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Cải cách tiền lương năm 2027 cần gắn với sức mua của người lao động - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUt1azNxTmtfQkRMak9rclZJRG9ocHVwR2xtNVktM3FJcVFrdF9GQ3QyanhKYlRvZHp6Wk1iQnF2MzNpOWQ1QVhjSndpZHFXWHc3TDN6THExVERKVEZ3cURLcEo4MFQxeC05ZmRUdUU3SVAtRElMNDM0YXZYT1RENWxZQ2JsT2JCZ0xfX2s1cFNhUHlBaXZucERLZExueW5NdlFYNWcwZWVSQQ?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-12-23T07:38:42Z",
+      "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
     {
       "title": "Doanh nghiệp tìm lời giải cho bài toán thiếu hụt nhân công - Thời Báo Ngân Hàng",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXRsaHBiXzZnTHRraW14ZmVFTEllR283MHl2LThqTVdZeDFzbV91VmNlbGMwWFkyTEtBaU5ibmZkWmpTaXFva0lfN0o2Q09mM1F5Z3FNQ2g3R2RmWFpyQnRsNUpacXRnSXR6RXZndXBMR2o4UjNWN2M3bXYwT0loM09MZ0M0azJQWXg1SHVaUnlmdjJZZVBCOHktcGtnZw?oc=5",
@@ -24,11 +69,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thị trường lao động đang xuất hiện diễn biến đáng chú ý - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkptMlNpVHVOM1U0ajgxVVh6VTlaNTNDc2Q0UkltajdYWUtQRUJLZ1lHWWJ1ZDdZRFRJYTN4TkhWTnVoRFRmMmNCb2NMb3dPTXBDbEg2Y3VTVGtzd1JTMVUwVE0wNHNhSVlrSDlTMElxczlMTTNRYkZUVVRqNTgteWpHMGNQVjJYMU1LYzJraWJreTBnR0pkZ0d2Zw?oc=5",
-      "source": "CafeF",
-      "published": "2026-12-23T00:20:00Z",
-      "topic": "Nhân sự / tiền lương",
+      "title": "Doanh nghiệp đẩy mạnh sản xuất, tăng tuyển dụng lao động - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZwazNzVTJKVXRYSzd1dHR4bWFhd0ttamF0S3g4WGlQbVpCVDNOdHlYU3o1NWpraTVPV21VQ0UtMGYwRUlxUzAzYnlZWXBvQXFkMmRLQXdGNUt3Y0dvVkV3NUdRU3dkYVNUVFZxQXNxU0ItWXZyaFlnM1dkZ3FLc3FjWVhTT1JncDJfOEJxZw?oc=5",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "published": "2026-12-22T22:44:40Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -42,11 +87,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Công đoàn đồng hành cùng doanh nghiệp \"giữ chân\" người lao động - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmtSWjFfYWNpeU5NVkNidTNNQXJkdDUtNkRMd0FPVmVST1ZPUUlxakI5Z21uRjlYUkY0aUJ6QTdGeHRIQnI3SVV1eG5HXzVPVXJhQXlYM0NLWkZZSXFydEk0NXpsVzlCZDNxS2VfMUE1aFhTbGVfdUROMmJMVFM5M0RtT1lVRUhYWDdFQQ?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-22T13:43:49Z",
-      "topic": "Tuyển dụng / lao động",
+      "title": "Thị trường lao động đang xuất hiện diễn biến đáng chú ý - Vietstock",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXzZHc1JTUHo3MHVPcGxNUXFPdXREZEJDMjVMOXFqUXptQjYwTS1ZaGVsWVdIZGFRcmJCYWowRG8wNHpyZkp1bzVzQ3VTdnNLSHdDd3hpTzM1aDFmVVppVm1nOVNFNjhJZnhPeGlaZ1Nua3REa0VJbzcxZGctb1FYZXhYYnZ3QlBlZjlkVkE3WmYyRVBBeXByVjR0bDBFYU92eFJ3?oc=5",
+      "source": "Vietstock",
+      "published": "2026-12-22T13:10:29Z",
+      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -69,11 +114,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Chuyên gia lao động: Người trẻ đang thay đổi \"luật chơi\" trên thị trường tuyển dụng - VnEconomy",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNktRUHBQbm0yT0w0QktRcTF1V0o2cnY3ajhuYWdrQWVxUFk0bEVSSFlNTlFUYVZhb2lwN0s5LV8zTmExVElSTTRzQV8tRmctTEhuZGc4T2haUW0tQjR2MVhsVHV0eWZTX1dpazNTR2RJNW5yRzVuRmxxdmFaTnZBVlU0SF9pOVNFYlRQeWNwTGI0cVlWYWJsN2hoVmtrNzJiR1h2dmE1ZFU?oc=5",
-      "source": "VnEconomy",
-      "published": "2026-12-22T00:25:33Z",
-      "topic": "Nhân sự / tiền lương",
+      "title": "Thị trường lao động sẽ tiếp tục đối mặt với nhiều khó khăn, thách thức - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEtKV1ZkSGs3WEdNVEhuQzhLUk1NUEt6S2NfUTd5OHlQNG5SN2VVaVBZLXVqNVNUbEpIRzFCMk8weEFSS3lvN0xjTS1ERElySXNhNHlPNGx0empDd20yT0tOeGNZUGowOTRxeHBuNDBwVTFGWXhLN3k3aHFWNDBORHBjc3FJdXFrbmUzRWY4Vm1TekZRSGh4UTRFX3ctczdueWNPTVRR?oc=5",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "published": "2026-12-21T08:00:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -82,15 +127,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzQwa0IzUHdOMXlaWmFGM0xsRTNJTy1tUEtuNk1LbnBsODB0OUFWVVhFcHkyd2s0WEVmTlQtRW9OWkdqdXBSeDZVTzZzcHJ4enoxMXgwaGVHU1JSVGZXZmdudlY4M29TOE5ibWFqb1NMcTdyNnRXMlFUUm1zQ3d2dnJxZGlUSXI0Sy1Yd0NjbmJodzFuZS1VWXItMGJYYlJvT1pjX3BOUFhjMTFfc3BjVVYyRkduQQ?oc=5",
       "source": "Mekong ASEAN",
       "published": "2026-12-21T07:13:53Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Tuyển 40.000 người nghỉ 39.000, FDI Nhật muốn nới trần giờ làm thêm - VnExpress",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVpvNUFiTkgxM0M4Tl8wXzVnemJXdnRHaEQzMDlMTnV2V0lnS1hMX3FkQk9pZU1PSEQ1dDlfV1lTV0FRMVNJeWg0TW1Ueld3WFZlTlVObk9pNTIzdTktcHdlaGlDa0dHUE5qTDlQNUw2ZDlXbl9VZ3dNU3RIVUdOVm9pRzJHMUp3T19LdG1KTVo1VUF6ZnV1S0wyMUd0c0I1ZWtF?oc=5",
-      "source": "VnExpress",
-      "published": "2026-12-21T05:01:39Z",
       "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -114,29 +150,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thiếu lao động có kỹ năng: Điểm nghẽn mới của doanh nghiệp khi bước vào năm 2027? - Thuonghieucongluan.com.vn",
+      "title": "Thiếu lao động có kỹ năng: Điểm nghẽn mới của doanh nghiệp khi bước vào năm 2027? - thuonghieucongluan.com.vn",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUozMm5hSUVGem1xa0V0Y0JqQ2xCSUZ6X2JadGdXZUR6YWtWZG1Bd2tJVlpEdjlFcnBSR2RvQVV3enhzMGNzLThkUGstTEZ5X2QzQjdyRmlYQXpEUnZJRDNnRENCWDg5TVhOSDNBTmNIZ1d4Q0xGeG53R1ZaSXdoMzVpME1oYWtUWmc1V0FnWE54TDAtMjBlWVRBNGR3Y1Z4bGsxeXM0cnBJZ2pBa2FoRWthZmllZTg1UFBYcF83b1JLdmRf?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
+      "source": "thuonghieucongluan.com.vn",
       "published": "2026-12-20T08:52:00Z",
       "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Doanh nghiệp đẩy mạnh sản xuất, tăng tuyển dụng lao động - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZwazNzVTJKVXRYSzd1dHR4bWFhd0ttamF0S3g4WGlQbVpCVDNOdHlYU3o1NWpraTVPV21VQ0UtMGYwRUlxUzAzYnlZWXBvQXFkMmRLQXdGNUt3Y0dvVkV3NUdRU3dkYVNUVFZxQXNxU0ItWXZyaFlnM1dkZ3FLc3FjWVhTT1JncDJfOEJxZw?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-18T08:00:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Lương của người lao động đạt 10,1 triệu đồng, thưởng Tết 2027 tăng 13% - Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEIyVGtPT0FHbS16R0JwYTR2cHV1czFPNW1SRU9PVmVLd0dEMlBQekIxUkd3NkhaRnJFNmJ5UFRjVXVKYkpwamlHanBTVkU5TzBETnFzU0YwM3hoRjlzdmZmQ29pYkN5eHVsYzlPcFI4Zng0ZTRRbjI2dDJDU3laNmRZWWtqSDZRc3U2V1lBRm9mdjFiQjBuZzhyYTRZX3c2aG9iZjhYXzdQY1daMkZSdzZmQU8zd1U3SXR6UUh6dFJMQURQZHAtQw?oc=5",
-      "source": "Báo Dân trí",
-      "published": "2026-12-17T04:41:15Z",
-      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -213,6 +231,15 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "Công nhân bỏ xưởng ra công trường xây dựng, doanh nghiệp gỗ phải tuyển cả người 60 tuổi vào làm việc - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNzB3dEdhWEZEZTVTVjNfbXQ5eU5zQUxTVlZOSHZrWlh5dS1LT0dDVmdnYkpYeXh4cHpnOEgxOVVXQUYzZTNEcXcxand5R2xSVVNXNUs3Q2s3SXVwNVpKcVZCN05BR1hsSHFROVFVZXh3a0t0ai14MW9rNmE2cTNLZnFrYUlpN0dNcFFHT09MTzRzVi1MUjVZUzdyZzhIakVJd0FBa2wwUzJhOHZhN052NXQ3aXV2XzVEb09zOWZGWENrMmtCWjVsejBBRExXaWlQeHI4NjNB?oc=5",
+      "source": "CafeF",
+      "published": "2026-12-12T08:00:00Z",
+      "topic": "Tuyển dụng / lao động",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "Thành phố Hồ Chí Minh: Nhu cầu tuyển dụng tăng cao trong tháng cuối năm 2026 - chinhsachcuocsong.vnanet.vn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYnREOFZvaEJrMHNCa21tZURGTUtLb0xBMy1lcjB0R3dKbTRkX3huY0JTWmoweFpJaGlVUHJkVi1pakJ2WkIweUVUV0pKLTh2YTFxSGl6UnFsbm5XdFZSUVJNSURNSllBblFvSkF4Y3lyNmFyaXhMZGF1Y2FhaUZMSVlCWWRWQWlVOHZPbmZvLWs2VXlla3BTVE1WRUo0TlI5eEtUbWRnUGdnUk91T0pMMkdiSE90MzQ5LVZXUE9UMlM?oc=5",
       "source": "chinhsachcuocsong.vnanet.vn",
@@ -222,11 +249,11 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thị trường lao động sẽ tiếp tục đối mặt với nhiều khó khăn, thách thức - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEtKV1ZkSGs3WEdNVEhuQzhLUk1NUEt6S2NfUTd5OHlQNG5SN2VVaVBZLXVqNVNUbEpIRzFCMk8weEFSS3lvN0xjTS1ERElySXNhNHlPNGx0empDd20yT0tOeGNZUGowOTRxeHBuNDBwVTFGWXhLN3k3aHFWNDBORHBjc3FJdXFrbmUzRWY4Vm1TekZRSGh4UTRFX3ctczdueWNPTVRR?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-11T08:00:00Z",
-      "topic": "Tuyển dụng / lao động",
+      "title": "Bảo đảm bình đẳng giới trong tiếp cận việc làm, đào tạo nghề và thị trường lao động - https://tcnnld.vn/",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3YtQ3VGQUM3ZXdOMmZiVDJIcFhHSlNIaUJ1bFVsc2Z2UnNkT0lOa253N3FZTGszdERWQVhuZUdPSDZfZ0NWVlpCWng0eGQ0aTFVNmlOd00tSTFmUW5jZ1pjUmFEME83c3NsV2pTSkpGaGQwU3R2b0NIalJPal9wWWJZOWRFSDhuUnJLa0I5dVB3TGg1RzdvUGttMi1jSXJVemprX1ZPQTQ2bVdHd2dla2s1X3EzdnNQRlBSakxlb3g?oc=5",
+      "source": "https://tcnnld.vn/",
+      "published": "2026-12-10T08:00:00Z",
+      "topic": "Nhân sự / tiền lương",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -245,6 +272,15 @@
       "source": "Thời Báo Ngân Hàng",
       "published": "2026-12-09T09:15:59Z",
       "topic": "Nhân sự / tiền lương",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Thị trường lao động cuối năm tăng nhiệt: Doanh nghiệp cần làm gì để tuyển đủ người và giữ chân lao động trước Tết? - Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUTFZN3o2SnBwNWJEcjhDTjI4VkdJT2lDTmpZc2Fwb3JYODZUM3E4YkpYaWFldkp0U1pvcl9ENUpNWTVKajgzNjNEVmdqci1URks3TTVON19jUFRucUlhZmlCMXVvdGt4OVh1aU9sQ1lwMkl2Vm1yaW5fazFpWGQwRWRzQW1iaDd6WDNQcVdQTTBoVmlNaEh2ODhtODJxNFRQc3I0bFIwWTA4Y2lLSHRSSUdZZTNkWF9rRVJMTExTY09EalBuV1N2ZHJFR2JfNmQzdmdnZFI5NnYzSC1sU25WeE5R?oc=5",
+      "source": "Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "published": "2026-12-05T08:00:00Z",
+      "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -276,9 +312,9 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Tình hình kinh tế - xã hội tỉnh Hà Tĩnh tháng 01 năm 2026 - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVVLcmkyVkczRllpUktXZVhhaE9FX0RHUWxyOTd6Yl82ZU1zVmlIVExlQ0VaZlJXQkNpLTJuYnZGdEpGUHFGMlBQVU9POXhyckRsT29EUENpRG1EMnk1eXFYV3F5QktEejZadXZ3YzdRMW1WeWFudHl0TGdXX0pkTC0tWklnTVowbnBjaEF0TlZxaWhCV2c?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "title": "Doanh nghiệp tăng nhu cầu tuyển dụng lao động, mở rộng cơ hội việc làm - Báo Hưng Yên",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFBMZV81OWx4YkdVcHVEVVFjaWE4bFFON0JhOWthWmctekJzSmRIUXY2ZXpkTmdpM3BBUk4yT1otSy15UXpLVGdfVnBUMXNRTXF4UDFYRUhzN19WMFNmeDR3Sk9NdW55OUZOYmZBQi1mbzNlTUNiTkhrZG9xVTc5cDJqcm9YTGF5Ym5tNE1IVDV0ekVueHJOeVNhUldSUU1fcEE1WWZXSQ?oc=5",
+      "source": "Báo Hưng Yên",
       "published": "2026-12-01T08:00:00Z",
       "topic": "Tuyển dụng / lao động",
       "category": "market",
@@ -294,28 +330,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thị trường lao động 2027: Cuộc đua về chất lượng nhân lực - Tạp chí Diễn đàn Doanh nghiệp",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVhnU1RzcGticjdhUW9nRGVTTDBFTUV6a002UjJyZVJqT3Z2RXFEb2hrNXVRV2g4MEF4eGpnZ2VYUnVHU0E2NHV6UUVnMlRtaEp6Q3R2dnNxTFc0NzBSS3dob2l4VEpTOXZYLU8zd2JBci1Ec0Q5WDU0bVE1clRTeXBhR3dYQjdUd0VCOEU0X2ZUNWlMYzNTRWptcmpxM0V1cWc?oc=5",
-      "source": "Tạp chí Diễn đàn Doanh nghiệp",
-      "published": "2026-11-27T08:00:00Z",
-      "topic": "Nhân sự / tiền lương",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Thị trường lao động cuối năm: Đầu việc tăng vẫn khó tuyển người - Báo Tin tức và Dân tộc - TTXVN",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWXE4RkZOc2dkeFFabWY1aG1NYXp4cWJIeUs1OURUY1ppWE5BRG1HOXd2SlozeFAtUWt6b0FzWUlGc2ZSUTZON3lGTDZBZEczWGZVOUxxTFdWSENjdk1JeGV6bVA4bzJLVVdWUmFYTHVYOXNaSHRYa1ZoQlJQa1JSM3VIQ3hZMFVKYjVIV21CWnF0M0Q2WkprOHN6dklrOGZNY0E?oc=5",
       "source": "Báo Tin tức và Dân tộc - TTXVN",
       "published": "2026-11-23T08:00:00Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Tháo gỡ khó khăn trong tuyển dụng, ổn định nguồn lao động cho Công ty TNHH Điện tử BYD Việt Nam - Báo Phú Thọ",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmhocFZqMWhRUUY0RzVyWDhhT2VIa3JRYlh2M2RHZkR1b3hkMDQ5QlFBNGxzVDZGMjI3SWoxMkcwbmpUbnZMMkxhTE1GcG1HaF9Tc2RPU3pUak1RWXlHZGVORnFCajc0SWJJWHFMSGxxcjVNSEFvSGwtUUJHenpXM09RMDF5YUpLeGdPRGZSanE0UU0xU0V1NWhYeW1iSHphR1hnX1gyajNfbmxGUklsZUZmZlBvWjJTNW5mM29Bd1NZSEpn?oc=5",
-      "source": "Báo Phú Thọ",
-      "published": "2026-11-04T08:00:00Z",
       "topic": "Tuyển dụng / lao động",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -339,29 +357,20 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thiếu lao động, nhiều doanh nghiệp ở Hải Phòng huy động công nhân tăng ca - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkM2UUx4aHFOeklUa2Z1N2oweFE5dDBKLTFHbU1vMEdqcW9oTk9OOGtaTjlKcUF0b3BxcTc4M0JjdUg1SHZVU2xlZGYyVV9Qdk53RER4VGpheUhpa0xjeEJ0WkNSd0tMV0JEMDdQYVItUjZpYzlUNHlzWjVTS2ZBa2tQMlg2V3NXbDVEYnRSZ3pNSFYtWXJ4Y2NrMzZYWmZaZ0haRXo4SmVDTm53MGU1bVhVRQ?oc=5",
-      "source": "Laodong.vn",
-      "published": "2026-10-22T07:00:00Z",
-      "topic": "Tuyển dụng / lao động",
+      "title": "Việt Nam lọt 'mắt xanh' của tập đoàn BPO hàng đầu thế giới - VietnamFinance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUJZR3otdzBCNFA3b2RwMDBadlZIQnNQeEM0aUhwX29BWWE4dlNVOTVXRThvZUlXV3I4emM2eGQ0NFE5OHNHbjJ2WHBYSV84cWs1bS1WZEJIcS14WXd5U05uMHRfSkJnUEZUOFZtaTBzZDdvRFN0b3NsQm1JdmJDbjE0WTZabnRab01uSEFmYmVVXzBsZ1FVcVctaw?oc=5",
+      "source": "VietnamFinance",
+      "published": "2026-07-30T07:00:00Z",
+      "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Thị trường lao động cuối năm: Doanh nghiệp thiếu người hay thiếu kỹ năng? - Cổng thông tin đài tiếng nói Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWdpMlQ4bGNGbHlkdXZXNTJjanV5bW1MRTVQRjdYQ1FJUjdYbEhEMVZZZVBob1lFU3VGdzhjeXMyV0NwcW9qX1p3ZWExenF5TWN0ZGFxZlEwaE95TGRXVkozUTVfOGNmb0J6M3JHZlZ5eFlBRmNjRGdrTWkyeG5pMzZ4TVU5ZnQwY2Z5dkU5QzBRZDZkQWVvYUdSMjItRzBSNnNZWXBrcw?oc=5",
-      "source": "Cổng thông tin đài tiếng nói Việt Nam",
-      "published": "2026-10-11T00:15:42Z",
-      "topic": "Tuyển dụng / lao động",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Thị trường lao động Việt Nam giai đoạn 2020-2025 dưới tác động của chuyển đổi số và bước ngoặt cải cách thể chế trong kỷ nguyên mới - https://tcnnld.vn/",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMG1tWWRPRUNBTk1hT1hyUEJJOXJYbUFPWl9pQmN4Sjd6SDRDZ2lCMVRYU3VMVkR3eFlfbHZIZXhyMFc4dXJSVlVGbVROXzh4R0RiUU9LUzlFMHJhWnNvd3ZQZXA2ZXBGVkRWb0N1X0tCdHFzMkRSb1U3M2x1N2kxUkhOMHA3WWNLdUtrNi14eDFEQ0lCMFpLTmdmdk9CVTdEU1hwYUk5MmFMR2RGLVFTZXh1SE9TVlNmaWVSR3dTeENDdEJHZGl3b1lETndZWk1heXZyc1BYVUc1ZEdjamdfcnRWNmwtQzhZTk5mNGRMcWd1Y2JwOGprY2pfN3QwaGZoUnc?oc=5",
-      "source": "https://tcnnld.vn/",
-      "published": "2026-09-12T07:00:00Z",
-      "topic": "Nhân sự / tiền lương",
+      "title": "National Economics University records five perfect-GPA valedictorians - Báo VietNamNet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjFzN19TMEhuU2tSNE50RVUzVTd0TFlxV1E4Ymh4c1dyQ0FFX2doRkpQS0c2bmx4cTZPWEtpbHpmNk42dHJEVmw4VTBtcEdQeHdLcXR5cUdFVUJhVXc0YzVRLWd4d0tZcGdsVldSWEFGNmhhc3lJS2tRaFc5aXdVRFI1YUI4OTIyWjJGQkdSR1B0WWk0ZVNORmhTNW0xbXZvMXJQT0RQYkRpWHc?oc=5",
+      "source": "Báo VietNamNet",
+      "published": "2026-05-24T07:00:00Z",
+      "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
@@ -370,6 +379,15 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlhROWx3cHpuUVJIeEJncm5NS3BkV2dJcm01R05xQkV5UmZQOVdWeTRnNUE0R2ZrMFpjcXc1SkpPWTFxTmUtczVwNkh6RmRMYnZLY2RQNnI1UmZWVzhJaTRKVW51UmJmRjNLTC1DSG5nOVhiVzN2ckE1MXlIOE5VZEhKRWNQbkNGQmMydWgyOTBjVlhzd3RsVkZLNWQ4c1RHdmpndG9hVGY1RU85TlJTb2NmWThQXzB4Mk9uLU5xVmlkVmN5VTVwaEhmM1l5TzYz?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
       "published": "2026-05-22T07:00:00Z",
+      "topic": "BPO / outsourcing",
+      "category": "market",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "transcosmos Việt Nam được vinh danh “Doanh nghiệp Xuất sắc châu Á” tại APEA 2025 - Baodautu.vn",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXpDeEo1TzYzZVh1aGFJbTM4cVhZNHdfajl2YUxCaC05elQ3YXMxZ2xRRTViYmpQeG1UOWZwWkRIVWc4aTlkNWJJYldVbDFkdG5NY0FBMzIzLTFKRE9QRXd5UENoeVFRYTlHTDhMUXdjVG9HeC15TDhrZENiU3hGVzJnV3kzNFlxVkZqQlFXLTR0b3MtYkZldURUZ2gzOGc5VC1YdlNTd2JaWVh5eXFBSw?oc=5",
+      "source": "Baodautu.vn",
+      "published": "2025-10-24T07:00:00Z",
       "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -384,15 +402,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Ngành BPO Việt Nam bứt tốc nhờ AI và tự động hóa: Cơ hội vàng cho ngành công nghiệp tỷ đô - Tin tức 24h",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS3p0Tm1kbmhOeE9XVWlTUWNLTXVQWWlhRktxTjI5dEV0ZzR1b3BGTzBfMHJQR0Q4aGxsZjJ2RzBZOTNVUkREbXd3U1hKaFk2RFlDTnowelFablAyNnVHNVMxMEsxRTc5UFJOTHZCWVdzM2FJdVQxODhheWJRemJtSzBncGZEVFdWNTdoQVFGWWpVM24zdFd6djVPWklPbzBkZVRVUll4UllUOGV4Qnk2LXJzZFBfaGdudGk4dW85TzREa2wxU0xWNjZvRFZFR2p5dFdITzZwb1FFTzhieTFuTlBB?oc=5",
-      "source": "Tin tức 24h",
-      "published": "2025-05-14T07:00:00Z",
-      "topic": "BPO / outsourcing",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "TDCX giữ vững thứ hạng là BPO hàng đầu Đông Nam Á và thứ 17 trên thế giới - Vietnam+ (VietnamPlus)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcS1CQUhFTDl3QXJTX0tKZ3o2VXhqVXJWd2JqVWRWMjdPTFRJU0RfeWptZTJ0MmFNeHpSUFpwcEZNVE5iZW9DS3dvSE1Id2hTNVBCU2VSeHR0YlhoQUpBeVg0X3ZGX0w1dDJWeXdrN1N1M3ZoWTQxbk5qUjNlaFZORFNsdnQ4NGxybHdIeXJ1RXFqM1BqUHpZWFhOdGp1ODF2UVBEaHF1cjNUNXRTZ3ZQQnpRdGhPSDQ?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
@@ -402,10 +411,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nhân Lương Tú Anh, Giám đốc điều hành NodeX Asia: Tiên phong cung cấp dịch vụ thuê ngoài quy trình kinh doanh - Baodautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEFHVlc3LTNTTFIyOF9HMVZYckU3RmtCYXZFc0NMOFNkTC1KaHlubDh1RUJKdHA3TnR6em1RZEEtQmExNGtoWjNWaGNIT05vZVE3Z1BqNW1QUjVMWXFxWHYyTUMzWXljT3hKNXVKX1piaWZCUm1ZeGNXYVZPVlJnamowR3V4cXM2aC1lamI2ZWVLdGd4ZUJaMnQ0djRKUnJkTkJEUzJsLWZKX05LSGEtcUtpcUVHODBOM3hZdFRETzFJblRiSGthOFg0YXpsV09VdlZYVUpUNG1tNFZOY1Nr?oc=5",
-      "source": "Baodautu.vn",
-      "published": "2024-09-29T07:00:00Z",
+      "title": "Samkoo Hàn Quốc ký kết hợp tác đầu tư với Mắt Bão BPO - theleader.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmNZbmdaRzl2Y2F5UEFCLV9nUjhXdkk1Nmp1dE9BVE43UmYtM1Y3T2RpOHdLV1VPbkhpakhnZlpRR0FSNUxLelhnZGpQN1hCVGwwT3JJbzFNb0tua2ZrTWdnWFhoZ1NnanE4UUhRemdFR040ckNUdS04N2xUeUZUOHRFNWFHZXlBd1pib0Y1bw?oc=5",
+      "source": "theleader.vn",
+      "published": "2024-08-20T00:52:16Z",
       "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -420,28 +429,19 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Doanh nghiệp Việt chi 2 tỉ USD cho ‘outsource’: Cơ hội nào cho lao động trẻ? - Thanh Niên",
+      "title": "Doanh nghiệp Việt chi 2 tỉ USD cho ‘outsource’: Cơ hội nào cho lao động trẻ? - Báo Thanh Niên",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanpNLVNJMUU4blc5eXFFQmhzVUZsMDFGQzFQejZnNHVNeVdVaXpPSnFOQmZuUXZndGZnc0VhQ1k4OV8tNDl2OUJXX1o2ZTJqT294LW5PUHIwNXdTRWxXLVE3Sy1UOHN3X3J1dXh5ZFFvRFZub25jZGotZFNxdTNqTW44TjB0b0kyalRnZHFCdkVtNEx2NkZybjhva2d2N2VsSXZua3U2UWNYRHd0?oc=5",
-      "source": "Thanh Niên",
+      "source": "Báo Thanh Niên",
       "published": "2022-08-26T07:00:00Z",
       "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Tự động hoá và cá nhân hoá trải nghiệm khách hàng tại thị trường Việt Nam - Brands Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWpYVDRYTlotQUpTRXNOUU1KeWUwclh3SVpheDFId1o3bV81WnUzTE1RVHFaV3VLNUVnVVJLVnhIR2JNckZCTm5QdkxvQ3hzUWdSYjg5YUttblJoX3pHdGJjOXVXd1AtbnUteHlOdXZaRGlseGFWNm5KNm1IM0NiNTZGMkQ4TkJnRGF1OG1XSVhYbUNJOTItLV9xbzJhUmNhTG5hWnNncjhVMFhjclE?oc=5",
-      "source": "Brands Vietnam",
-      "published": "2021-09-07T07:00:00Z",
-      "topic": "Contact center / CSKH",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Chứng chỉ IT Passport Nhật Bản và những điều cần biết - KILALA",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTnQ4V3dqbVdjLUNZZjZRX3lrM3ViWEJ3bmc1VUJBR09NV2E5ZjAtWDBnZmlHQmxCcmxBMmtVTHJwb09uRHNGY28yRno3UlpJeEJwNk1fSkZDaDFkSFRVSU1USHR5bjdBWExHLUY4Mmtia3hTcWNTamk2ZnJqRlU3TTU3bkc0TEhUeHQwbllvcmlHUXRGN1NTYUd3?oc=5",
-      "source": "KILALA",
-      "published": "2021-06-01T07:00:00Z",
+      "title": "Việt Nam - Điểm đến đầu tư an toàn, hấp dẫn của khu vực và toàn cầu - Baodautu.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSHlPUnFzNDI2Wm5yZUhnbVVWaGdHdEZxMWdqS3E1cWhIUFNIbmZGazQ0V2VLT3BmUnR4SWc0eXZkaHZ5aGxiMF9pVGQ2dDRsT09ad2dUMlBtT3ppUHF3SGxTNWpOR2xrTS1aYWJtM3lETUJpSy1EWmlvQWVjRDhwN3ZPSGdKM25CQ1lGUTgxQ1FPZ1dwRUVFOTZpc0h4OW5X?oc=5",
+      "source": "Baodautu.vn",
+      "published": "2021-01-09T08:00:00Z",
       "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
@@ -470,15 +470,6 @@
       "source": "Brands Vietnam",
       "published": "2020-06-14T04:29:20Z",
       "topic": "Contact center / CSKH",
-      "category": "market",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Mắt Bão BPO bắt tay Samkoo phát triển ngành nhân lực tại Việt Nam - Baodautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXRPV0R6LU0wUFFCSUxBU3NYNGJLdUltNTBQYUxPb0JGYzFlYVRLTGZoVFluN05CZ0J5Mmc3aTZMcGdsamZfOVdpdU9RR0xGZk53VWROb0lDMmJIeUVsTm1rZmYxaGNNa2VMMTBSeThwM3B2ZUt2emFtYmR1N29XazZxREpreHdhOHRyZDZ3SF9zS1J4QlpPdWMtTlZIR28?oc=5",
-      "source": "Baodautu.vn",
-      "published": "2019-06-03T07:00:00Z",
-      "topic": "BPO / outsourcing",
       "category": "market",
       "verificationStatus": "Cần xác minh"
     }
