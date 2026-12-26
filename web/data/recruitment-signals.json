@@ -1,19 +1,10 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-25T07:31:27Z",
+  "updatedAt": "2026-12-26T07:05:28Z",
   "provider": "Google News RSS",
   "itemCount": 27,
   "items": [
-    {
-      "title": "Doanh nghiệp Hà Tĩnh mở rộng kênh tuyển dụng, tăng sức hút với lao động - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXRxVWZJQVRycTMxQlZ1MkM0NEMtN3MtbEdkbWNsUFdmZ1BacmV1VU5zdWQxZTdKR1VBNHp1UXJrdDFBREt3MXcxR0piZ0FQTGxzWWNGRFgwUDZqSDZiN1dXUDBub2UyOWZYNjAyQVlhRTFmVk1oYkppcnNyd1FSaDlQM3diVUpEWXVpdUlISW1jWkc1di1wTEY5NHplZ2RveUZ0SnFR?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-23T00:49:39Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
     {
       "title": "Vinfast Hà Tĩnh tuyển 3.000 lao động, sàn giao dịch nóng lên trước giờ G - Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZ3WkYyWlF4aDhCOGJKWXRMZE02YzZ2dDd0cWMxNEdTb2cyR3plVUtoUFROR05VNzk4VW9MVDVobFpVYzZIWndsUnlwZTNTRVl3SUZBOWtrSEVwb0ZRR1hUSkJGVmtMTHExOENjaTRXWkprVGJYQnpES0pMV2VCbW5jeEdsTGtWU3JPcUpkZWtZQUpCbjhESklCdmM5S2xjODBZTHJ3?oc=5",
@@ -78,15 +69,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Vincons tiếp tục tuyển dụng 200.000 công nhân xây dựng lương tới 50 triệu đồng/tháng, không cần kinh nghiệm, bao ăn ở miễn phí - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNHdzZU1tS2JBZzFjTFpYeDhMRTBuZ2wyYUV2WUwxOUZYb0JzR19lZXVRN1VlNUJRODlEOGZWREgweWpjVmRodHQ4TVZrY3RJRFl2RFJJNVVBUWNka2J2S0xTLTMtS29TRXpLNkVIYmdIV1FJRWhYOV9XSmNmLWlXRWVJS3U1YUhYSHo0OGpvX1B2TU5iX2tRSUJEMnNmVHgwdExwZVdDZTk4UWF5V19kamMybXpUcjNvZ3hoX2lfVU9wWE42Q09ENTBDdzR0OExkMWhrNVA1d2Q4el9yazBxQUVtZUJ4VEF2alc1LVhBb3p4QkNGd0E?oc=5",
-      "source": "CafeF",
-      "published": "2026-11-03T08:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Đại dự án ở Quảng Ninh đang tuyển dụng hơn 4.000 tài xế lái xe ben - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWtBTDJ5TTZJQTdjY0NZdGh2YTZzN2tkQXp4V281V0RET3hxTmE5Z2lGaHBTMnFCdGdzRFZvdkpqbGw4cU8xUFdsMTNHV1NxMkRRamFyQzJReS1HQjF3SGZhV05IS2thT1ZlX1lwZm9BcGNLNzk1TFBTSG9NamgxTlo2bGpNcExzNU5OTnRnZUIwRVppUWkyOVlpUWVRaUZMR1l6ejRhb0Y5Zw?oc=5",
       "source": "Laodong.vn",
@@ -127,6 +109,24 @@
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQSGFacjlnNWk0VnZoX2ltbnk0SEl0LU0xLTNHMVNwZW5qeXptdjd6SkRfN1JmaEhIVDF5MzFqTzExRDd3VEMyQnFpRjVFQjRub2hDWXFKaG1WSlZFeFM5b2lxc2h3N0I1eUw0cEdWX3FCNVg0eU5rY203RlNOUTVONEFiVElNZWpXSU95VTdYLWFhV21EcjJlZTdiaFdUMW9YQlJ2T0l2VTZxRlVuT182TEsyTUhSNDBmbnNuamFhUVlLN01JZlZkQUJ3WUJkWGhJNklZR3BmbHdHdVNUN3B1TnJwWmoxNVVBa0FEOTc5UEFaclNCb2tJcktVOVVMNWNINWkwUkMyZFdyWklrVi1VdjZWOVNTSFg1VmQ2TkFRdnIzMFo4MXh3?oc=5",
       "source": "CafeF",
       "published": "2026-10-02T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Sở hữu hơn 120.000 lao động cơ hữu, VinCons vẫn đang tuyển thêm số lượng lớn - Znews",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXlwa3YyX0R1WWwzbnBsdGFPT2hFQzBWWmRDVzJKRXZjMmgzMS1PbHFuQVN4ZTVMc0p3ZnZ6amM3XzFTenJfcUZSbGRRcExya29TZEU5NnM0OF9Oc0hfaFJITVV5MENjUS1GZFZEeEg3aV9LdEhWS3Z1TzBIU0NZTWRwT3diUG1lazZ6cWpsUV8zSnRwQjhtaU91S2MwUEJnelMxcXE3Z3ByWWlP?oc=5",
+      "source": "Znews",
+      "published": "2026-10-02T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Doanh nghiệp tăng tuyển dụng cuối năm, dự báo “khát” nhân sự logistics - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFpHVGR6VG03QWZZYnQ0WXV5ZWxYaUM1LXlQejlMRldWb0RuNUJOTmdkV0dJaS1LVUVFYmYyM0tJV0lnWW1yWm13a2ptakYxRzZWYVF1VXFPVmhGd2pxYTNuaDlxc05RUk85RWluTkplc0x3MU81eGViTngxTnhtVm5vU3dtbGdtX1lZalNvVldwUE9PaU93aTF3YVFDRUFERTl1bEo0SC1Da2JOM3hVNzFTaWlfWWlYWmlxWjh3?oc=5",
+      "source": "Tổng Liên Đoàn Lao Động Việt Nam",
+      "published": "2026-09-19T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -195,10 +195,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Intel tuyển dụng vị trí nào? Mức lương theo từng vị trí tại Intel - Vieclam24h",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10TmZIOG9zd1h5d0Y3dnBVZFVfdXBUTXpRdlpvbWtIX0VTaE92dENVc2FjaHg2U2llWFVKLXFxNHpQWFE4d2ROeTVPYVFRNHBWUFpZaXJKdWxuaUF3Z192SUdvR3lUdkdsUW95YzdrVnVxR0Jycmc?oc=5",
-      "source": "Vieclam24h",
-      "published": "2026-06-09T09:47:38Z",
+      "title": "Meta Business AI: Lời giải mới cho bài toán chăm sóc khách hàng khi số lượng tin nhắn tăng cao - Advertising Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXgyeHhPUjFsdDRJLVc5c05oVndiVVJMTnpieEpGVDhEZ2VTOEN5NEgxdnpmTkZlOWhtYmlFeW4taENadnp3WV9EeVotY1hRS3FtbGdtY294OEU5b3hWVTFqYWpqc21FVHpWOG9JN0pLNHRFX1dwdXNRM092ZWNFc2Z2RVp1MFVOSFVCM1lmVnJreV8tdDBqU3VQYWliZGZhVHZPQmtyajN0bGhSMXAxdlljbjJOMGg0THVQZFRoWHhENmpzS3NmVmpaRzc?oc=5",
+      "source": "Advertising Vietnam",
+      "published": "2026-06-24T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
