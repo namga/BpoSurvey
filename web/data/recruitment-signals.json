@@ -1,10 +1,19 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-26T07:05:28Z",
+  "updatedAt": "2026-12-27T06:57:49Z",
   "provider": "Google News RSS",
   "itemCount": 27,
   "items": [
+    {
+      "title": "Giữ nhịp sản xuất, giải bài toán nhân lực trong các khu công nghiệp - chinhsachcuocsong.vnanet.vn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRC1FVWhRWTJyYlZGZXVCRkpYM3RhYk9TdnJtMDRCelZUd3dJY0tyaWpUTjlrLW9RT3NmdVdTaWNKTHpLamZNWnZfb3MtLXNpZWlNTUZ5dHZkaUdzVGptZFd1Zm5qLUhHRGlla1F6eUZVdUI3SFBHX2ZWQ0JWb01VamNNel95OGVoQXhOUFE4N0Jja1hRb3h5Vkg3SmVodVRuMlk5T01Ram00YVc2S3dMNTlkREw?oc=5",
+      "source": "chinhsachcuocsong.vnanet.vn",
+      "published": "2026-12-27T02:47:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
     {
       "title": "Vinfast Hà Tĩnh tuyển 3.000 lao động, sàn giao dịch nóng lên trước giờ G - Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZ3WkYyWlF4aDhCOGJKWXRMZE02YzZ2dDd0cWMxNEdTb2cyR3plVUtoUFROR05VNzk4VW9MVDVobFpVYzZIWndsUnlwZTNTRVl3SUZBOWtrSEVwb0ZRR1hUSkJGVmtMTHExOENjaTRXWkprVGJYQnpES0pMV2VCbW5jeEdsTGtWU3JPcUpkZWtZQUpCbjhESklCdmM5S2xjODBZTHJ3?oc=5",
@@ -69,6 +78,15 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "Tỷ phú Phạm Nhật Vượng đang tuyển 30.000 người cùng xây hai siêu đô thị, thu nhập lên tới 50 triệu đồng, ăn ở miễn phí, chưa có tay nghề được đào tạo - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdi11emZMWW55eUMtRjJFRkV1cjdEVlpPRFVHVGI0OEN4RVRmLTR1aXNDYmxldEQ3bWgzT0R3MFZETkVsQnY5bTI0Q2JqanhOVGo3dFF2VDZ3UjNxdUtvLU1qUmlSYWJRY01sQ0FaTUlWcXFHRTVRN0VGcG95REdFRmFKUUdGSlhxaE1wM3hVYnBmS3dKV3RROENBRVhMNWtkMjQxdmQ0RnVrVXI1X1JpdEgyMkY5RW1tY0JZNWI5R3d0b2x1eklmdWlPTFUxTm5TNUdHYWQ4cUhoN3hicm5FcUExazJqY2dRTk0wWFNXcThnZXNxbllvTVU2OHRZX1d2d09JNmFlRllpQ21pWnd5Q2xfdV8tOGg3aFBKajJzQ1BSd3B0REU5Q1ZJNk5TSmt5MjVRRQ?oc=5",
+      "source": "CafeF",
+      "published": "2026-11-03T08:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "Đại dự án ở Quảng Ninh đang tuyển dụng hơn 4.000 tài xế lái xe ben - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWtBTDJ5TTZJQTdjY0NZdGh2YTZzN2tkQXp4V281V0RET3hxTmE5Z2lGaHBTMnFCdGdzRFZvdkpqbGw4cU8xUFdsMTNHV1NxMkRRamFyQzJReS1HQjF3SGZhV05IS2thT1ZlX1lwZm9BcGNLNzk1TFBTSG9NamgxTlo2bGpNcExzNU5OTnRnZUIwRVppUWkyOVlpUWVRaUZMR1l6ejRhb0Y5Zw?oc=5",
       "source": "Laodong.vn",
@@ -114,24 +132,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Sở hữu hơn 120.000 lao động cơ hữu, VinCons vẫn đang tuyển thêm số lượng lớn - Znews",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXlwa3YyX0R1WWwzbnBsdGFPT2hFQzBWWmRDVzJKRXZjMmgzMS1PbHFuQVN4ZTVMc0p3ZnZ6amM3XzFTenJfcUZSbGRRcExya29TZEU5NnM0OF9Oc0hfaFJITVV5MENjUS1GZFZEeEg3aV9LdEhWS3Z1TzBIU0NZTWRwT3diUG1lazZ6cWpsUV8zSnRwQjhtaU91S2MwUEJnelMxcXE3Z3ByWWlP?oc=5",
-      "source": "Znews",
-      "published": "2026-10-02T07:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "Doanh nghiệp tăng tuyển dụng cuối năm, dự báo “khát” nhân sự logistics - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFpHVGR6VG03QWZZYnQ0WXV5ZWxYaUM1LXlQejlMRldWb0RuNUJOTmdkV0dJaS1LVUVFYmYyM0tJV0lnWW1yWm13a2ptakYxRzZWYVF1VXFPVmhGd2pxYTNuaDlxc05RUk85RWluTkplc0x3MU81eGViTngxTnhtVm5vU3dtbGdtX1lZalNvVldwUE9PaU93aTF3YVFDRUFERTl1bEo0SC1Da2JOM3hVNzFTaWlfWWlYWmlxWjh3?oc=5",
-      "source": "Tổng Liên Đoàn Lao Động Việt Nam",
-      "published": "2026-09-19T07:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Cuộc đua tìm kiếm nguồn nhân lực của các doanh nghiệp tại Bắc Ninh - thuonghieucongluan.com.vn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWE4QWVYS25QRFNDQS1HVVpvLVJqUnFVMTBDRVd0SHRMdDV6eThRbnVXeDVrcFp6RU5mS2V4MTFpMUN2NUxHUVpuRnVyQXE0bE45ZzZHU2lYemRNQ0tuSWlhczNvcFNZWlFZN3U1YlV0OWhncXdZUzFtRjVOSDExNEh5bW1SbGlEQ0RhdVUwYVlzakg4RnJTRUx5cFlnWk40N0lLQ0JFbzVHajdadjE3T1ZJWQ?oc=5",
       "source": "thuonghieucongluan.com.vn",
@@ -141,19 +141,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Top các công ty logistics ở Việt Nam lớn nhất hiện nay - Vieclam24h",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTloxRjZpYmYwaXJXWFVMbm1vUHp2LXByaGZtQkgwQ216TS1WNnRmaFliR1VJTEs4MThIM0N6eHA4RHBaSVZEUTF6S0cwcjBwSnZIYmlzLVNZYXVkcm9KaS1NaWxoQmpLaE02OWR2VEQ3aS1IR2hmdWV1czJyTGl5STFPQWp4ZE4tekVj?oc=5",
-      "source": "Vieclam24h",
-      "published": "2026-09-10T15:04:36Z",
-      "topic": "Chăm sóc khách hàng / Sales",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "VinCons chọn “lối đi khó” xây dựng lực lượng cơ hữu 200.000 người để đi đường xa - Baodautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU44ZkpIU1BNTEFMX0ZsdElhVXZuTkN2SEk5bUlnOW5uYThydDc2cGsxRVoyVFJSekwzUlVaX1BKOWpsSHR3cTVrVWxWdGVTeUxnT0VnZmhod1RwX1ZFYkZuR01XUndTTWhYLTVMemZMNWlKTVJJaFdDNUdmQzV4dXlVZE92ODdqNFZiMGtuWC1NME5mTkg4aHg3QXVmUXJDMmgwclBFZVpyTHZKWG9F?oc=5",
-      "source": "Baodautu.vn",
-      "published": "2026-09-07T07:00:00Z",
+      "title": "Loạt siêu dự án khởi công, TPHCM cần gấp hơn 150.000 lao động xây dựng - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDY1OWRKQ21iM2lFNmM2WGtHOEJrdXcxMmxRRi11c1luUThrTTYwTzd5T3JlS3ZQS3lGQnJlaDhJVzdmQ1BhbjNkTVZoVDVtRWFQZmFaMHhsSFFZakdHWThiSjA0Ukx6MkNZSU94QXR2ZVY2Z2t4QjJGZXZ6VnBacFgzVmU0LVFxTTBzdkNGT0ZnVXRxUHRhd3FTQ0RPVnM5WXN2Qlk3aVFhSzBx?oc=5",
+      "source": "CafeF",
+      "published": "2026-09-11T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -226,6 +217,15 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUjcxcDU3RGQ2dmd6aWR6U08tYTBjbVNBeEwyUzNMRk52eDJIS3Q2NDNxSUs5YkROR29aZFFMNVpQZTIzVEhwS0lPWjlfTHdaZnkxNDBxTFlPejUtRFh4SkJRUVV4cmV5YVI5b1BVQTZZQkVVOC1iN0VwMlUxdjZKOFkzRHQ1bVd2ajR1d0RfRHMyYXpMdUhqdA?oc=5",
       "source": "Brands Vietnam",
       "published": "2026-02-11T08:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "TOP 10+ công ty marketing uy tín nhất tại Việt Nam - Vieclam24h",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03d1d1Y2ticVR6dFB2eFR0bXM3VDN4Q2VyUnZrU2M3dldNcHV2T1huSEdKZ2VPbmRtSm5KZzdNUFBsb3FhUWk5dXliaHVlem9tUFY5VzBtSW5XdVB3ZngxM3BlWHZaaElIc0xRRFlqZy1YMVZmU0Fv?oc=5",
+      "source": "Vieclam24h",
+      "published": "2025-05-01T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
