@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-27T06:57:49Z",
+  "updatedAt": "2026-12-28T07:54:30Z",
   "provider": "Google News RSS",
-  "itemCount": 27,
+  "itemCount": 28,
   "items": [
     {
       "title": "Giữ nhịp sản xuất, giải bài toán nhân lực trong các khu công nghiệp - chinhsachcuocsong.vnanet.vn",
@@ -78,15 +78,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Tỷ phú Phạm Nhật Vượng đang tuyển 30.000 người cùng xây hai siêu đô thị, thu nhập lên tới 50 triệu đồng, ăn ở miễn phí, chưa có tay nghề được đào tạo - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdi11emZMWW55eUMtRjJFRkV1cjdEVlpPRFVHVGI0OEN4RVRmLTR1aXNDYmxldEQ3bWgzT0R3MFZETkVsQnY5bTI0Q2JqanhOVGo3dFF2VDZ3UjNxdUtvLU1qUmlSYWJRY01sQ0FaTUlWcXFHRTVRN0VGcG95REdFRmFKUUdGSlhxaE1wM3hVYnBmS3dKV3RROENBRVhMNWtkMjQxdmQ0RnVrVXI1X1JpdEgyMkY5RW1tY0JZNWI5R3d0b2x1eklmdWlPTFUxTm5TNUdHYWQ4cUhoN3hicm5FcUExazJqY2dRTk0wWFNXcThnZXNxbllvTVU2OHRZX1d2d09JNmFlRllpQ21pWnd5Q2xfdV8tOGg3aFBKajJzQ1BSd3B0REU5Q1ZJNk5TSmt5MjVRRQ?oc=5",
-      "source": "CafeF",
-      "published": "2026-11-03T08:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Đại dự án ở Quảng Ninh đang tuyển dụng hơn 4.000 tài xế lái xe ben - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWtBTDJ5TTZJQTdjY0NZdGh2YTZzN2tkQXp4V281V0RET3hxTmE5Z2lGaHBTMnFCdGdzRFZvdkpqbGw4cU8xUFdsMTNHV1NxMkRRamFyQzJReS1HQjF3SGZhV05IS2thT1ZlX1lwZm9BcGNLNzk1TFBTSG9NamgxTlo2bGpNcExzNU5OTnRnZUIwRVppUWkyOVlpUWVRaUZMR1l6ejRhb0Y5Zw?oc=5",
       "source": "Laodong.vn",
@@ -145,6 +136,15 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDY1OWRKQ21iM2lFNmM2WGtHOEJrdXcxMmxRRi11c1luUThrTTYwTzd5T3JlS3ZQS3lGQnJlaDhJVzdmQ1BhbjNkTVZoVDVtRWFQZmFaMHhsSFFZakdHWThiSjA0Ukx6MkNZSU94QXR2ZVY2Z2t4QjJGZXZ6VnBacFgzVmU0LVFxTTBzdkNGT0ZnVXRxUHRhd3FTQ0RPVnM5WXN2Qlk3aVFhSzBx?oc=5",
       "source": "CafeF",
       "published": "2026-09-11T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "VinCons chọn “lối đi khó” xây dựng lực lượng cơ hữu 200.000 người để đi đường xa - Baodautu.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU44ZkpIU1BNTEFMX0ZsdElhVXZuTkN2SEk5bUlnOW5uYThydDc2cGsxRVoyVFJSekwzUlVaX1BKOWpsSHR3cTVrVWxWdGVTeUxnT0VnZmhod1RwX1ZFYkZuR01XUndTTWhYLTVMemZMNWlKTVJJaFdDNUdmQzV4dXlVZE92ODdqNFZiMGtuWC1NME5mTkg4aHg3QXVmUXJDMmgwclBFZVpyTHZKWG9F?oc=5",
+      "source": "Baodautu.vn",
+      "published": "2026-09-07T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -235,6 +235,15 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUZxR2I3VzBFNlN0dXlNNUp3OW1rMU9pbF9OV3ZiVTltbVpCV1RkU3QwVUlHRUhHc2xkSDUxMEx2WWptcUVQQW91SDF2SFk1VFBqWmxRR3FBUDFaaUJVTlU3Z2hSWl84Z1ltSm9HcGt3ZE1DUDYtQm02Ynl3ZEMteW5ISVFHTXpaem5tTWZ1ZFFkN3dNazBlVkJtRlpJSEpPYnRDRncwWUtFeWtrb21OUDZOcGlWTzFBLVhfODF3?oc=5",
       "source": "Brands Vietnam",
       "published": "2024-05-01T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Tự động hoá và cá nhân hoá trải nghiệm khách hàng tại thị trường Việt Nam - Brands Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWpYVDRYTlotQUpTRXNOUU1KeWUwclh3SVpheDFId1o3bV81WnUzTE1RVHFaV3VLNUVnVVJLVnhIR2JNckZCTm5QdkxvQ3hzUWdSYjg5YUttblJoX3pHdGJjOXVXd1AtbnUteHlOdXZaRGlseGFWNm5KNm1IM0NiNTZGMkQ4TkJnRGF1OG1XSVhYbUNJOTItLV9xbzJhUmNhTG5hWnNncjhVMFhjclE?oc=5",
+      "source": "Brands Vietnam",
+      "published": "2021-09-07T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
