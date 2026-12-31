@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "feed": "recruitment",
-  "updatedAt": "2026-12-30T07:46:20Z",
+  "updatedAt": "2026-12-31T07:49:04Z",
   "provider": "Google News RSS",
-  "itemCount": 31,
+  "itemCount": 32,
   "items": [
     {
       "title": "Giữ nhịp sản xuất, giải bài toán nhân lực trong các khu công nghiệp - chinhsachcuocsong.vnanet.vn",
@@ -69,15 +69,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Cần tuyển 200.000 công nhân xây dựng, Vincons treo thưởng tới 30 triệu đồng cho người giới thiệu - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1hTVFrMGJqMzdSTXNYSFR3Ni10Nml6dEZWaDBYRU1uZ1Rld1A5Vjh6WlRVa0g3WS1yZDNINFd5eE9HX3hsXzQ1SXp5SDNJdlc4NDhOZzlCOTlHQ2VxSEdHazFkeV9aRDFYN0lad3BWZ0syNFktaTZnNFpMUUF1UUsza3ljaG9GdmpKbXlaQ0w4NDZPWWRDS1U3MDdkYTJOb3VoMEE5RmVBUlMxT1MwWFJjYk9QLTQ4MkFoeHA2aXBLSDBaZlpxVlpFLW5BbFU?oc=5",
-      "source": "CafeF",
-      "published": "2026-11-05T08:00:00Z",
-      "topic": "Sản xuất / Nhân sự số lượng lớn",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Tỷ phú Phạm Nhật Vượng đang tuyển 30.000 người cùng xây hai siêu đô thị, thu nhập lên tới 50 triệu đồng, ăn ở miễn phí, chưa có tay nghề được đào tạo - CafeF",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdi11emZMWW55eUMtRjJFRkV1cjdEVlpPRFVHVGI0OEN4RVRmLTR1aXNDYmxldEQ3bWgzT0R3MFZETkVsQnY5bTI0Q2JqanhOVGo3dFF2VDZ3UjNxdUtvLU1qUmlSYWJRY01sQ0FaTUlWcXFHRTVRN0VGcG95REdFRmFKUUdGSlhxaE1wM3hVYnBmS3dKV3RROENBRVhMNWtkMjQxdmQ0RnVrVXI1X1JpdEgyMkY5RW1tY0JZNWI5R3d0b2x1eklmdWlPTFUxTm5TNUdHYWQ4cUhoN3hicm5FcUExazJqY2dRTk0wWFNXcThnZXNxbllvTVU2OHRZX1d2d09JNmFlRllpQ21pWnd5Q2xfdV8tOGg3aFBKajJzQ1BSd3B0REU5Q1ZJNk5TSmt5MjVRRQ?oc=5",
       "source": "CafeF",
@@ -123,10 +114,28 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "10 ứng dụng AI trong doanh nghiệp phổ biến năm 2026 - MISA.VN",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UDhKTVlSejZab2Fob3FLTkZUem5SaG1Jb3NKcFlKdWZkSmFiR21LSlp4S0M3b1ExOW9CQVRhTFA1eXlZc1Y4RGd6UVRjRmkxdFE?oc=5",
+      "source": "MISA.VN",
+      "published": "2026-10-06T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "“Cơn lốc” tuyển dụng chưa từng có từ tỷ phú Phạm Nhật Vượng: Thợ xây, sơn, ốp lát... lương tới 41 triệu đồng/tháng, đã có 120.000 công nhân vẫn tuyển thêm 80.000 người nữa - CafeF",
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQSGFacjlnNWk0VnZoX2ltbnk0SEl0LU0xLTNHMVNwZW5qeXptdjd6SkRfN1JmaEhIVDF5MzFqTzExRDd3VEMyQnFpRjVFQjRub2hDWXFKaG1WSlZFeFM5b2lxc2h3N0I1eUw0cEdWX3FCNVg0eU5rY203RlNOUTVONEFiVElNZWpXSU95VTdYLWFhV21EcjJlZTdiaFdUMW9YQlJ2T0l2VTZxRlVuT182TEsyTUhSNDBmbnNuamFhUVlLN01JZlZkQUJ3WUJkWGhJNklZR3BmbHdHdVNUN3B1TnJwWmoxNVVBa0FEOTc5UEFaclNCb2tJcktVOVVMNWNINWkwUkMyZFdyWklrVi1VdjZWOVNTSFg1VmQ2TkFRdnIzMFo4MXh3?oc=5",
       "source": "CafeF",
       "published": "2026-10-02T07:00:00Z",
+      "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "Doanh nghiệp tăng tuyển dụng cuối năm, dự báo “khát” nhân sự logistics - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFpHVGR6VG03QWZZYnQ0WXV5ZWxYaUM1LXlQejlMRldWb0RuNUJOTmdkV0dJaS1LVUVFYmYyM0tJV0lnWW1yWm13a2ptakYxRzZWYVF1VXFPVmhGd2pxYTNuaDlxc05RUk85RWluTkplc0x3MU81eGViTngxTnhtVm5vU3dtbGdtX1lZalNvVldwUE9PaU93aTF3YVFDRUFERTl1bEo0SC1Da2JOM3hVNzFTaWlfWWlYWmlxWjh3?oc=5",
+      "source": "Tổng Liên Đoàn Lao Động Việt Nam",
+      "published": "2026-09-19T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
@@ -146,6 +155,15 @@
       "source": "Baodautu.vn",
       "published": "2026-09-07T07:00:00Z",
       "topic": "Sản xuất / Nhân sự số lượng lớn",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
+      "title": "+50 tên chương trình khuyến mãi hay ấn tượng, vần điệu, tạo FOMO - MISA.VN",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtRjFQQWlsT21RaF83MzJDajFGTVlIRkhPUWlZUS1pUWtIODV1UXRRX1pnd0ZSb0d4YWxfV0JYSWItNDdBeVRzU3ZBclJfMHFUR1hkbDBVT25neWREcWNZazBnTURlSTc1a0czcg?oc=5",
+      "source": "MISA.VN",
+      "published": "2026-08-20T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
     },
@@ -177,15 +195,6 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "Số tổng đài MISA và 6 kênh hỗ trợ khách hàng chính thức 2025 - Hóa Đơn Điện Tử MISA MEINVOICE",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wQVd4Y0JTOWNPb29wT19zQllIS2dvbm52cW9vc0c2VkZGZE5NSlc0RzZXQWlwdUdTblQ3MlQ0cDNFWWg5aWxsa3ppS21Hdi15d3J0UHNCb3czbW9CZG5BQWFlaw?oc=5",
-      "source": "Hóa Đơn Điện Tử MISA MEINVOICE",
-      "published": "2026-07-05T07:00:00Z",
-      "topic": "Chăm sóc khách hàng / Sales",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
       "title": "Meta Business AI: Lời giải mới cho bài toán chăm sóc khách hàng khi số lượng tin nhắn tăng cao - Advertising Vietnam",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXgyeHhPUjFsdDRJLVc5c05oVndiVVJMTnpieEpGVDhEZ2VTOEN5NEgxdnpmTkZlOWhtYmlFeW4taENadnp3WV9EeVotY1hRS3FtbGdtY294OEU5b3hWVTFqYWpqc21FVHpWOG9JN0pLNHRFX1dwdXNRM092ZWNFc2Z2RVp1MFVOSFVCM1lmVnJreV8tdDBqU3VQYWliZGZhVHZPQmtyajN0bGhSMXAxdlljbjJOMGg0THVQZFRoWHhENmpzS3NmVmpaRzc?oc=5",
       "source": "Advertising Vietnam",
@@ -204,6 +213,15 @@
       "verificationStatus": "Cần xác minh"
     },
     {
+      "title": "Thị trường mỹ phẩm Việt Nam: Cập nhật xu hướng nổi bật 2025 - MISA.VN",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vYmZDanNGcXBUajZrOERjUzN4WEFEcnR1aEQzT3hNQTdUTkRuVkxsN2pwdFYxSFJRb0lOWUlxRTB5eWlYQ0RBOFhrYnhuM01xeHhpdWtfckVhdnZaUGRkakJpU1V2dw?oc=5",
+      "source": "MISA.VN",
+      "published": "2026-05-25T07:00:00Z",
+      "topic": "Chăm sóc khách hàng / Sales",
+      "category": "recruitment",
+      "verificationStatus": "Cần xác minh"
+    },
+    {
       "title": "Hỗ trợ doanh nghiệp tháo gỡ khó khăn trong tuyển dụng lao động - Báo Phú Thọ",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMTR4OUEzZC1RNVEtb2taQ0FybkZXTkp4UE5Ga29paTVzbFNteHZpTG5pbkNYRkkzMWtvQ2h6ZjdEa2MtV0J0el9NNjN0VGpqZElVLUVJV0NqdFhEbjhRZUhhUlNScktvU2dvUTA3VmNKbXV3SnloMEhkZFZuZ3N5YUg5bTdGTXd4eTJuanJRN25FVGUtNmJoS3dR?oc=5",
       "source": "Báo Phú Thọ",
@@ -215,15 +233,6 @@
     {
       "title": "VietJet tuyển dụng: Mức lương hấp dẫn, môi trường làm việc chuẩn quốc tế - Vieclam24h",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qQjZLdXZkRUxaWmNrbVNlSWFTRzRNeGxnZU9kQ3RYd2lDa295bkFiVWJXWlYxdGRrZ0dBQndvODhWUFAwQkYyWF9KaHlCQk1ueXJUNmxGQTRFVGdZUDh0dWllbGF1M1hmeF9WbnpubHpwa2FMNWR1VQ?oc=5",
-      "source": "Vieclam24h",
-      "published": "2026-05-01T07:00:00Z",
-      "topic": "Chăm sóc khách hàng / Sales",
-      "category": "recruitment",
-      "verificationStatus": "Cần xác minh"
-    },
-    {
-      "title": "TikTok tuyển dụng các vị trí gì? Lương tại TikTok có cao không? - Vieclam24h",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45V2MxQ2dWOWdSem5MNVVBeEdvTWFPMnFNdTRaTUhwcll0VWpPczRqa3dCVExkbWw3TVM4WnlRQTF5NktVQ0JBUGZUUVhnUEVWRXhSd0JVelZxUEt5Z2M5ck5ubzItQUk3RDIxWmlvNHBzM1Y2NEtz?oc=5",
       "source": "Vieclam24h",
       "published": "2026-05-01T07:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
@@ -249,10 +258,10 @@
       "verificationStatus": "Cần xác minh"
     },
     {
-      "title": "TOP 10+ công ty marketing uy tín nhất tại Việt Nam - Vieclam24h",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03d1d1Y2ticVR6dFB2eFR0bXM3VDN4Q2VyUnZrU2M3dldNcHV2T1huSEdKZ2VPbmRtSm5KZzdNUFBsb3FhUWk5dXliaHVlem9tUFY5VzBtSW5XdVB3ZngxM3BlWHZaaElIc0xRRFlqZy1YMVZmU0Fv?oc=5",
-      "source": "Vieclam24h",
-      "published": "2025-05-01T07:00:00Z",
+      "title": "Top 10 công ty AI Việt Nam: Ai đang dẫn dắt cuộc chơi AI? - MISA.VN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GejUwaVFId2ZfUnpwY2wyVlgxeVFHWE1Sc21kTE4wYWdjalhyZkRMcGRwc3ZPSWttRFpYYm9SakxSMFdtWklCX2ZFaGhEOTdJbC0yTW50MTBFTTVuYWphc1FldWkyN0tWZ2dSQlRn?oc=5",
+      "source": "MISA.VN",
+      "published": "2025-12-03T08:00:00Z",
       "topic": "Chăm sóc khách hàng / Sales",
       "category": "recruitment",
       "verificationStatus": "Cần xác minh"
